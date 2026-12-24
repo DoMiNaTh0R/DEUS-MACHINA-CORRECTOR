@@ -5,6 +5,11 @@ Pegas un texto (aunque sea un libro entero), pulsas **Analizar** y ves cada erro
 resaltado con un color según su tipo; al pasar el ratón encima aparece una tarjeta con
 la explicación y las sugerencias para corregirlo con un clic.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/captura_oscuro.png">
+  <img src="docs/captura_claro.png" width="940" alt="La app con un texto revisado: las faltas salen resaltadas con un color según su tipo; en «Se me olvido», una tarjeta explica que lleva tilde y propone «olvidó». A la derecha, la lista de los 10 errores con su corrección.">
+</picture>
+
 **Todo es local y funciona sin internet**: no hay servidores externos ni telemetría.
 El motor gramatical corre como un proceso que solo acepta conexiones desde la misma PC
 (`127.0.0.1`) y arranca con un proxy inexistente, así que no podría salir a internet
