@@ -1,0 +1,1534 @@
+{
+ "app": {
+  "correctos": {
+   "frases cotidianas": {
+    "textos": 4000,
+    "palabras": 32764,
+    "errores": 149,
+    "consejos": 122,
+    "tocados": 135
+   },
+   "Wikipedia": {
+    "textos": 68,
+    "palabras": 6337,
+    "errores": 43,
+    "consejos": 49,
+    "tocados": 24
+   },
+   "novela": {
+    "textos": 700,
+    "palabras": 33606,
+    "errores": 303,
+    "consejos": 290,
+    "tocados": 205
+   },
+   "escritas a mano": {
+    "textos": 73,
+    "palabras": 693,
+    "errores": 2,
+    "consejos": 0,
+    "tocados": 2
+   },
+   "total": {
+    "textos": 4841,
+    "palabras": 73400,
+    "errores": 497,
+    "consejos": 461,
+    "tocados": 366
+   }
+  },
+  "deteccion": {
+   "precision": 0.8282548476454293,
+   "recall": 0.91102985984156,
+   "f1": 0.8676726639582123,
+   "f05": 0.8435842455704773
+  },
+  "correccion": {
+   "precision": 0.8160664819944599,
+   "recall": 0.8976234003656307,
+   "f1": 0.8549042367962856,
+   "f05": 0.8311702968062296
+  },
+  "errores": {
+   "n": 6564,
+   "detectados": 5980,
+   "primera": 5892,
+   "alguna": 5948,
+   "limpios": 5342,
+   "de_mas": 743
+  },
+  "tipos": {
+   "letra_omitida": {
+    "n": 130,
+    "detectados": 128,
+    "primera": 117,
+    "alguna": 128,
+    "limpios": 108,
+    "de_mas": 13
+   },
+   "letra_repetida": {
+    "n": 130,
+    "detectados": 130,
+    "primera": 129,
+    "alguna": 129,
+    "limpios": 122,
+    "de_mas": 8
+   },
+   "letras_invertidas": {
+    "n": 130,
+    "detectados": 130,
+    "primera": 127,
+    "alguna": 130,
+    "limpios": 119,
+    "de_mas": 11
+   },
+   "tecla_vecina": {
+    "n": 130,
+    "detectados": 130,
+    "primera": 124,
+    "alguna": 129,
+    "limpios": 110,
+    "de_mas": 15
+   },
+   "b_v": {
+    "n": 130,
+    "detectados": 130,
+    "primera": 130,
+    "alguna": 130,
+    "limpios": 120,
+    "de_mas": 10
+   },
+   "s_c_z": {
+    "n": 130,
+    "detectados": 130,
+    "primera": 130,
+    "alguna": 130,
+    "limpios": 119,
+    "de_mas": 11
+   },
+   "h_muda": {
+    "n": 130,
+    "detectados": 130,
+    "primera": 130,
+    "alguna": 130,
+    "limpios": 118,
+    "de_mas": 13
+   },
+   "ll_y": {
+    "n": 130,
+    "detectados": 129,
+    "primera": 129,
+    "alguna": 129,
+    "limpios": 112,
+    "de_mas": 22
+   },
+   "g_j": {
+    "n": 130,
+    "detectados": 130,
+    "primera": 130,
+    "alguna": 130,
+    "limpios": 117,
+    "de_mas": 17
+   },
+   "x_s_cc": {
+    "n": 130,
+    "detectados": 130,
+    "primera": 129,
+    "alguna": 130,
+    "limpios": 120,
+    "de_mas": 12
+   },
+   "m_n_r": {
+    "n": 130,
+    "detectados": 130,
+    "primera": 128,
+    "alguna": 130,
+    "limpios": 117,
+    "de_mas": 13
+   },
+   "qu_k": {
+    "n": 130,
+    "detectados": 130,
+    "primera": 128,
+    "alguna": 129,
+    "limpios": 114,
+    "de_mas": 17
+   },
+   "nombre_con_errata": {
+    "n": 130,
+    "detectados": 113,
+    "primera": 112,
+    "alguna": 113,
+    "limpios": 93,
+    "de_mas": 23
+   },
+   "errata_inicial": {
+    "n": 130,
+    "detectados": 125,
+    "primera": 119,
+    "alguna": 125,
+    "limpios": 112,
+    "de_mas": 10
+   },
+   "nombre_sin_tilde": {
+    "n": 130,
+    "detectados": 129,
+    "primera": 129,
+    "alguna": 129,
+    "limpios": 113,
+    "de_mas": 17
+   },
+   "pegadas": {
+    "n": 130,
+    "detectados": 129,
+    "primera": 128,
+    "alguna": 129,
+    "limpios": 116,
+    "de_mas": 14
+   },
+   "separadas": {
+    "n": 130,
+    "detectados": 130,
+    "primera": 128,
+    "alguna": 128,
+    "limpios": 112,
+    "de_mas": 20
+   },
+   "tilde_omitida": {
+    "n": 130,
+    "detectados": 130,
+    "primera": 130,
+    "alguna": 130,
+    "limpios": 116,
+    "de_mas": 15
+   },
+   "tilde_de_mas": {
+    "n": 130,
+    "detectados": 130,
+    "primera": 129,
+    "alguna": 130,
+    "limpios": 119,
+    "de_mas": 17
+   },
+   "tilde_omitida_palabra_real": {
+    "n": 130,
+    "detectados": 108,
+    "primera": 107,
+    "alguna": 108,
+    "limpios": 87,
+    "de_mas": 26
+   },
+   "tilde_de_mas_palabra_real": {
+    "n": 130,
+    "detectados": 125,
+    "primera": 124,
+    "alguna": 124,
+    "limpios": 105,
+    "de_mas": 22
+   },
+   "homofonos": {
+    "n": 130,
+    "detectados": 125,
+    "primera": 125,
+    "alguna": 125,
+    "limpios": 108,
+    "de_mas": 22
+   },
+   "porque_por_que": {
+    "n": 130,
+    "detectados": 124,
+    "primera": 124,
+    "alguna": 124,
+    "limpios": 112,
+    "de_mas": 12
+   },
+   "sino_si_no": {
+    "n": 130,
+    "detectados": 125,
+    "primera": 125,
+    "alguna": 125,
+    "limpios": 114,
+    "de_mas": 18
+   },
+   "tecleo_palabra_real": {
+    "n": 130,
+    "detectados": 38,
+    "primera": 24,
+    "alguna": 33,
+    "limpios": 23,
+    "de_mas": 24
+   },
+   "concordancia_determinante": {
+    "n": 130,
+    "detectados": 121,
+    "primera": 116,
+    "alguna": 120,
+    "limpios": 103,
+    "de_mas": 18
+   },
+   "concordancia_adjetivo": {
+    "n": 130,
+    "detectados": 111,
+    "primera": 109,
+    "alguna": 110,
+    "limpios": 90,
+    "de_mas": 22
+   },
+   "concordancia_atributo": {
+    "n": 69,
+    "detectados": 59,
+    "primera": 59,
+    "alguna": 59,
+    "limpios": 46,
+    "de_mas": 24
+   },
+   "concordancia_sujeto_cerca": {
+    "n": 130,
+    "detectados": 123,
+    "primera": 122,
+    "alguna": 122,
+    "limpios": 109,
+    "de_mas": 17
+   },
+   "concordancia_sujeto_lejos": {
+    "n": 130,
+    "detectados": 111,
+    "primera": 110,
+    "alguna": 110,
+    "limpios": 97,
+    "de_mas": 18
+   },
+   "conjugacion": {
+    "n": 130,
+    "detectados": 123,
+    "primera": 123,
+    "alguna": 123,
+    "limpios": 109,
+    "de_mas": 16
+   },
+   "modo_verbal": {
+    "n": 130,
+    "detectados": 121,
+    "primera": 113,
+    "alguna": 121,
+    "limpios": 107,
+    "de_mas": 9
+   },
+   "haber_impersonal": {
+    "n": 52,
+    "detectados": 52,
+    "primera": 52,
+    "alguna": 52,
+    "limpios": 50,
+    "de_mas": 2
+   },
+   "preposicion": {
+    "n": 130,
+    "detectados": 115,
+    "primera": 113,
+    "alguna": 113,
+    "limpios": 101,
+    "de_mas": 18
+   },
+   "falta_preposicion": {
+    "n": 130,
+    "detectados": 124,
+    "primera": 124,
+    "alguna": 124,
+    "limpios": 116,
+    "de_mas": 12
+   },
+   "queismo": {
+    "n": 130,
+    "detectados": 127,
+    "primera": 127,
+    "alguna": 127,
+    "limpios": 124,
+    "de_mas": 5
+   },
+   "dequeismo": {
+    "n": 130,
+    "detectados": 128,
+    "primera": 125,
+    "alguna": 125,
+    "limpios": 116,
+    "de_mas": 11
+   },
+   "palabra_omitida": {
+    "n": 130,
+    "detectados": 21,
+    "primera": 20,
+    "alguna": 20,
+    "limpios": 20,
+    "de_mas": 10
+   },
+   "palabra_repetida": {
+    "n": 130,
+    "detectados": 127,
+    "primera": 122,
+    "alguna": 122,
+    "limpios": 109,
+    "de_mas": 15
+   },
+   "coma_antes_de_pero": {
+    "n": 130,
+    "detectados": 110,
+    "primera": 109,
+    "alguna": 109,
+    "limpios": 99,
+    "de_mas": 13
+   },
+   "coma_tras_conector": {
+    "n": 103,
+    "detectados": 81,
+    "primera": 81,
+    "alguna": 81,
+    "limpios": 76,
+    "de_mas": 7
+   },
+   "coma_vocativo": {
+    "n": 100,
+    "detectados": 73,
+    "primera": 73,
+    "alguna": 73,
+    "limpios": 69,
+    "de_mas": 1
+   },
+   "coma_sujeto_verbo": {
+    "n": 130,
+    "detectados": 98,
+    "primera": 96,
+    "alguna": 96,
+    "limpios": 91,
+    "de_mas": 11
+   },
+   "coma_enumeracion": {
+    "n": 130,
+    "detectados": 51,
+    "primera": 49,
+    "alguna": 49,
+    "limpios": 47,
+    "de_mas": 22
+   },
+   "signo_apertura": {
+    "n": 130,
+    "detectados": 129,
+    "primera": 129,
+    "alguna": 129,
+    "limpios": 124,
+    "de_mas": 5
+   },
+   "signo_cierre": {
+    "n": 130,
+    "detectados": 130,
+    "primera": 130,
+    "alguna": 130,
+    "limpios": 125,
+    "de_mas": 5
+   },
+   "espacio_antes_de_coma": {
+    "n": 130,
+    "detectados": 130,
+    "primera": 130,
+    "alguna": 130,
+    "limpios": 117,
+    "de_mas": 12
+   },
+   "falta_espacio": {
+    "n": 130,
+    "detectados": 130,
+    "primera": 130,
+    "alguna": 130,
+    "limpios": 115,
+    "de_mas": 17
+   },
+   "espacio_doble": {
+    "n": 130,
+    "detectados": 130,
+    "primera": 130,
+    "alguna": 130,
+    "limpios": 120,
+    "de_mas": 13
+   },
+   "minuscula_inicial": {
+    "n": 130,
+    "detectados": 130,
+    "primera": 130,
+    "alguna": 130,
+    "limpios": 120,
+    "de_mas": 11
+   },
+   "nombre_en_minuscula": {
+    "n": 130,
+    "detectados": 129,
+    "primera": 128,
+    "alguna": 129,
+    "limpios": 118,
+    "de_mas": 10
+   },
+   "mayuscula_de_mas": {
+    "n": 130,
+    "detectados": 108,
+    "primera": 107,
+    "alguna": 107,
+    "limpios": 98,
+    "de_mas": 17
+   }
+  },
+  "categorias": {
+   "Ortografía": {
+    "n": 2080,
+    "detectados": 2054,
+    "primera": 2018,
+    "alguna": 2049,
+    "limpios": 1829,
+    "de_mas": 229
+   },
+   "Acentuación": {
+    "n": 650,
+    "detectados": 622,
+    "primera": 619,
+    "alguna": 621,
+    "limpios": 540,
+    "de_mas": 97
+   },
+   "Contexto": {
+    "n": 520,
+    "detectados": 412,
+    "primera": 398,
+    "alguna": 407,
+    "limpios": 357,
+    "de_mas": 76
+   },
+   "Concordancia": {
+    "n": 589,
+    "detectados": 525,
+    "primera": 516,
+    "alguna": 521,
+    "limpios": 445,
+    "de_mas": 99
+   },
+   "Verbos": {
+    "n": 312,
+    "detectados": 296,
+    "primera": 288,
+    "alguna": 296,
+    "limpios": 266,
+    "de_mas": 27
+   },
+   "Sintaxis": {
+    "n": 780,
+    "detectados": 642,
+    "primera": 631,
+    "alguna": 631,
+    "limpios": 586,
+    "de_mas": 71
+   },
+   "Puntuación": {
+    "n": 1243,
+    "detectados": 1062,
+    "primera": 1057,
+    "alguna": 1057,
+    "limpios": 983,
+    "de_mas": 106
+   },
+   "Mayúsculas": {
+    "n": 390,
+    "detectados": 367,
+    "primera": 365,
+    "alguna": 366,
+    "limpios": 336,
+    "de_mas": 38
+   }
+  },
+  "dificultades": {
+   "fácil": {
+    "n": 2600,
+    "detectados": 2592,
+    "primera": 2559,
+    "alguna": 2584,
+    "limpios": 2334,
+    "de_mas": 266
+   },
+   "media": {
+    "n": 2105,
+    "detectados": 1986,
+    "primera": 1964,
+    "alguna": 1977,
+    "limpios": 1783,
+    "de_mas": 223
+   },
+   "difícil": {
+    "n": 1469,
+    "detectados": 1232,
+    "primera": 1215,
+    "alguna": 1224,
+    "limpios": 1085,
+    "de_mas": 202
+   },
+   "muy difícil": {
+    "n": 390,
+    "detectados": 170,
+    "primera": 154,
+    "alguna": 163,
+    "limpios": 140,
+    "de_mas": 52
+   }
+  },
+  "reales": {
+   "aprendiz avanzado": {
+    "textos": 86,
+    "pedidos": 2498,
+    "hechos": 819,
+    "aciertos": 407,
+    "encima": 626,
+    "marcas": 832,
+    "utiles": 629,
+    "precision": 0.49694749694749696,
+    "recall": 0.16293034427542033,
+    "f05": 0.35244198129546245,
+    "encima_pct": 0.25060048038430743,
+    "utiles_pct": 0.7560096153846154
+   }
+  },
+  "pares": {
+   "correctas": 80,
+   "correctas_bien": 79,
+   "con_error_vistas": 47,
+   "con_error": 53,
+   "con_error_bien": 45
+  },
+  "reglas": {
+   "languagetool/REPUBLICA": {
+    "aciertos": 1,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/APARTE": {
+    "aciertos": 0,
+    "en_correcto": 1,
+    "junto_a_error": 0
+   },
+   "languagetool/ADEMAS": {
+    "aciertos": 1,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/EL_TILDE": {
+    "aciertos": 2,
+    "en_correcto": 0,
+    "junto_a_error": 4
+   },
+   "contexto/CTX_SI_CONDICIONAL": {
+    "aciertos": 42,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/QUE_TILDE1": {
+    "aciertos": 3,
+    "en_correcto": 3,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_LE_LES": {
+    "aciertos": 0,
+    "en_correcto": 0,
+    "junto_a_error": 3
+   },
+   "languagetool/MIN_DIAS_SEMANA": {
+    "aciertos": 1,
+    "en_correcto": 1,
+    "junto_a_error": 18
+   },
+   "languagetool/AGREEMENT_NUMERAL_PLURAL": {
+    "aciertos": 1,
+    "en_correcto": 15,
+    "junto_a_error": 6
+   },
+   "languagetool/ES_SIMPLE_REPLACE_SIMPLE_SANCHEZ": {
+    "aciertos": 2,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_PUNTO_FALTANTE": {
+    "aciertos": 0,
+    "en_correcto": 0,
+    "junto_a_error": 2
+   },
+   "contexto/CTX_HABER": {
+    "aciertos": 1,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/A_VER_HABER": {
+    "aciertos": 2,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_PERIFRASIS_A": {
+    "aciertos": 93,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/AUN2": {
+    "aciertos": 0,
+    "en_correcto": 1,
+    "junto_a_error": 1
+   },
+   "languagetool/ES_SIMPLE_REPLACE_SIMPLE_DIAS": {
+    "aciertos": 2,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_TILDE_DIACRITICA": {
+    "aciertos": 4,
+    "en_correcto": 3,
+    "junto_a_error": 7
+   },
+   "languagetool/PRON_HABER_PARTICIPIO": {
+    "aciertos": 1,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/PREFIJOS_JUNTOS_EN_DICCIONARIO": {
+    "aciertos": 0,
+    "en_correcto": 1,
+    "junto_a_error": 0
+   },
+   "languagetool/QUE_SIN_TILDE": {
+    "aciertos": 0,
+    "en_correcto": 0,
+    "junto_a_error": 1
+   },
+   "languagetool/HE_HA": {
+    "aciertos": 0,
+    "en_correcto": 0,
+    "junto_a_error": 1
+   },
+   "languagetool/SERA": {
+    "aciertos": 3,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/SAO_PAULO": {
+    "aciertos": 0,
+    "en_correcto": 0,
+    "junto_a_error": 3
+   },
+   "languagetool/ES_SIMPLE_REPLACE_SIMPLE_GOMEZ": {
+    "aciertos": 4,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/INCORRECT_SPACES": {
+    "aciertos": 1,
+    "en_correcto": 5,
+    "junto_a_error": 2
+   },
+   "languagetool/INGLES": {
+    "aciertos": 2,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_HABER_IMPERSONAL": {
+    "aciertos": 38,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/VOY_INF": {
+    "aciertos": 0,
+    "en_correcto": 0,
+    "junto_a_error": 2
+   },
+   "contexto/CTX_SUENAN_IGUAL": {
+    "aciertos": 110,
+    "en_correcto": 1,
+    "junto_a_error": 0
+   },
+   "languagetool/ID_HUBO_HUBIERON": {
+    "aciertos": 14,
+    "en_correcto": 0,
+    "junto_a_error": 2
+   },
+   "languagetool/ULTIMA": {
+    "aciertos": 1,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_FALTA_PALABRA": {
+    "aciertos": 2,
+    "en_correcto": 4,
+    "junto_a_error": 3
+   },
+   "hunspell/HUNSPELL_TILDE": {
+    "aciertos": 36,
+    "en_correcto": 8,
+    "junto_a_error": 16
+   },
+   "languagetool/ROMPIDO_ROTO": {
+    "aciertos": 1,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_COMA_VOCATIVO": {
+    "aciertos": 74,
+    "en_correcto": 0,
+    "junto_a_error": 2
+   },
+   "contexto/CTX_CITA": {
+    "aciertos": 0,
+    "en_correcto": 1,
+    "junto_a_error": 0
+   },
+   "languagetool/HACE_UN_MES_ATRAS": {
+    "aciertos": 0,
+    "en_correcto": 1,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_COMA_CONECTOR": {
+    "aciertos": 80,
+    "en_correcto": 6,
+    "junto_a_error": 5
+   },
+   "languagetool/VES_VEZ": {
+    "aciertos": 1,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_ABREVIATURA_CHAT": {
+    "aciertos": 9,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_TILDE_PRETERITO_3": {
+    "aciertos": 29,
+    "en_correcto": 7,
+    "junto_a_error": 6
+   },
+   "languagetool/ES_MULTITOKEN_SPELLING_TWO": {
+    "aciertos": 27,
+    "en_correcto": 0,
+    "junto_a_error": 4
+   },
+   "languagetool/ES_SIMPLE_REPLACE_SIMPLE_ESTAN": {
+    "aciertos": 3,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/O_NO_TILDE": {
+    "aciertos": 0,
+    "en_correcto": 0,
+    "junto_a_error": 4
+   },
+   "languagetool/ECHO_HECHO": {
+    "aciertos": 2,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/ESTO_ESTE": {
+    "aciertos": 0,
+    "en_correcto": 1,
+    "junto_a_error": 0
+   },
+   "languagetool/HABER_DE_INFINITIVO": {
+    "aciertos": 0,
+    "en_correcto": 1,
+    "junto_a_error": 0
+   },
+   "languagetool/ABREVIATURA_NUMERO": {
+    "aciertos": 0,
+    "en_correcto": 2,
+    "junto_a_error": 0
+   },
+   "languagetool/VERA": {
+    "aciertos": 0,
+    "en_correcto": 0,
+    "junto_a_error": 1
+   },
+   "languagetool/CAPITALIZATION_AFTER_QUESTION_MARK": {
+    "aciertos": 0,
+    "en_correcto": 13,
+    "junto_a_error": 2
+   },
+   "contexto/CTX_NOMBRE_SIN_TILDE": {
+    "aciertos": 0,
+    "en_correcto": 0,
+    "junto_a_error": 2
+   },
+   "languagetool/HE_E": {
+    "aciertos": 1,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/A_PARTICIPIO": {
+    "aciertos": 11,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_PALABRA_PARTIDA": {
+    "aciertos": 119,
+    "en_correcto": 2,
+    "junto_a_error": 4
+   },
+   "languagetool/ES_SIMPLE_REPLACE_SIMPLE_HABIA": {
+    "aciertos": 1,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_HECHO": {
+    "aciertos": 4,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_VAYA": {
+    "aciertos": 1,
+    "en_correcto": 0,
+    "junto_a_error": 1
+   },
+   "languagetool/ES_SIMPLE_REPLACE_SIMPLE_ESTAVA": {
+    "aciertos": 1,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_VEZ": {
+    "aciertos": 6,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/HA_A": {
+    "aciertos": 3,
+    "en_correcto": 0,
+    "junto_a_error": 2
+   },
+   "languagetool/VERBO_MODAL_INFINITIVO": {
+    "aciertos": 3,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/PUNTO_LETRA": {
+    "aciertos": 8,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_NOMBRE_PROPIO": {
+    "aciertos": 50,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/ORA_HORA": {
+    "aciertos": 2,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/ES_SIMPLE_REPLACE_SIMPLE_LOPEZ": {
+    "aciertos": 3,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/ES_SIMPLE_REPLACE_SIMPLE_GARAGE": {
+    "aciertos": 0,
+    "en_correcto": 1,
+    "junto_a_error": 0
+   },
+   "languagetool/COMMA_SINO2": {
+    "aciertos": 0,
+    "en_correcto": 2,
+    "junto_a_error": 4
+   },
+   "contexto/CTX_INTERROGATIVA_DIRECTA": {
+    "aciertos": 0,
+    "en_correcto": 3,
+    "junto_a_error": 0
+   },
+   "languagetool/SE_CREO2": {
+    "aciertos": 1,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_FALTA_PREPOSICION": {
+    "aciertos": 33,
+    "en_correcto": 1,
+    "junto_a_error": 1
+   },
+   "contexto/CTX_QUEISMO": {
+    "aciertos": 126,
+    "en_correcto": 2,
+    "junto_a_error": 4
+   },
+   "contexto/CTX_MAYUSCULA_INDEBIDA": {
+    "aciertos": 106,
+    "en_correcto": 42,
+    "junto_a_error": 85
+   },
+   "languagetool/MIN_MESES": {
+    "aciertos": 1,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/VOY_HA_INF": {
+    "aciertos": 1,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_SI_AFIRMATIVO": {
+    "aciertos": 1,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_VERBO_IRREGULAR": {
+    "aciertos": 8,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/ES_MULTITOKEN_SPELLING_THREE": {
+    "aciertos": 2,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/AGREEMENT_SER_ADJ_SG": {
+    "aciertos": 3,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_CONCORDANCIA_DETERMINANTE": {
+    "aciertos": 121,
+    "en_correcto": 6,
+    "junto_a_error": 19
+   },
+   "languagetool/SALIO": {
+    "aciertos": 1,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/AGREEMENT_PARTICIPLE_NOUN": {
+    "aciertos": 1,
+    "en_correcto": 2,
+    "junto_a_error": 1
+   },
+   "languagetool/COMA_SUJETO_PREDICADO": {
+    "aciertos": 2,
+    "en_correcto": 1,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_SUBJUNTIVO": {
+    "aciertos": 78,
+    "en_correcto": 3,
+    "junto_a_error": 0
+   },
+   "languagetool/WRONG_IMPERATIVE": {
+    "aciertos": 3,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "hunspell/HUNSPELL_CONFUSION": {
+    "aciertos": 0,
+    "en_correcto": 1,
+    "junto_a_error": 1
+   },
+   "languagetool/EN_TANTO": {
+    "aciertos": 0,
+    "en_correcto": 1,
+    "junto_a_error": 2
+   },
+   "languagetool/ES_SIMPLE_REPLACE_SIMPLE_RODRIGUEZ": {
+    "aciertos": 4,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/MORFOLOGIK_RULE_ES": {
+    "aciertos": 2325,
+    "en_correcto": 177,
+    "junto_a_error": 311
+   },
+   "languagetool/ES_SIMPLE_REPLACE_SIMPLE_NUÑEZ": {
+    "aciertos": 2,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/HABER_GERUNDIO": {
+    "aciertos": 0,
+    "en_correcto": 0,
+    "junto_a_error": 1
+   },
+   "languagetool/AGREEMENT_ADJ_NOUN": {
+    "aciertos": 3,
+    "en_correcto": 7,
+    "junto_a_error": 9
+   },
+   "languagetool/ES_SIMPLE_REPLACE_SIMPLE_CATÁRQUICO": {
+    "aciertos": 0,
+    "en_correcto": 1,
+    "junto_a_error": 1
+   },
+   "languagetool/ES_SIMPLE_REPLACE_SIMPLE_MARTINEZ": {
+    "aciertos": 1,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/HACIA_TILDE": {
+    "aciertos": 0,
+    "en_correcto": 2,
+    "junto_a_error": 1
+   },
+   "languagetool/NO_IMPERATIVO": {
+    "aciertos": 1,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/COMMA_PARENTHESIS_WHITESPACE": {
+    "aciertos": 253,
+    "en_correcto": 35,
+    "junto_a_error": 2
+   },
+   "languagetool/AGREEMENT_DET_GN": {
+    "aciertos": 1,
+    "en_correcto": 1,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_COMA_CONJUNCION": {
+    "aciertos": 77,
+    "en_correcto": 13,
+    "junto_a_error": 19
+   },
+   "languagetool/ES_QUESTION_MARK": {
+    "aciertos": 115,
+    "en_correcto": 9,
+    "junto_a_error": 9
+   },
+   "languagetool/AUN": {
+    "aciertos": 0,
+    "en_correcto": 0,
+    "junto_a_error": 2
+   },
+   "languagetool/MONOSILABOS": {
+    "aciertos": 0,
+    "en_correcto": 2,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_PALABRAS_PEGADAS": {
+    "aciertos": 79,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/ES_INITIAL_QUESTION_MARK": {
+    "aciertos": 130,
+    "en_correcto": 5,
+    "junto_a_error": 8
+   },
+   "languagetool/QUE_TILDE2": {
+    "aciertos": 1,
+    "en_correcto": 5,
+    "junto_a_error": 3
+   },
+   "languagetool/SE": {
+    "aciertos": 1,
+    "en_correcto": 5,
+    "junto_a_error": 7
+   },
+   "languagetool/COMMA_SINO": {
+    "aciertos": 6,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_TILDE_SOBRANTE": {
+    "aciertos": 73,
+    "en_correcto": 9,
+    "junto_a_error": 6
+   },
+   "contexto/CTX_MAYUSCULAS_SOSTENIDAS": {
+    "aciertos": 0,
+    "en_correcto": 1,
+    "junto_a_error": 1
+   },
+   "languagetool/MI_SIN_TILDE": {
+    "aciertos": 1,
+    "en_correcto": 2,
+    "junto_a_error": 0
+   },
+   "languagetool/CONTINUA": {
+    "aciertos": 0,
+    "en_correcto": 0,
+    "junto_a_error": 1
+   },
+   "languagetool/MI_TILDE": {
+    "aciertos": 3,
+    "en_correcto": 1,
+    "junto_a_error": 0
+   },
+   "languagetool/HAIGA": {
+    "aciertos": 10,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_TILDE_VERBO": {
+    "aciertos": 26,
+    "en_correcto": 1,
+    "junto_a_error": 3
+   },
+   "languagetool/MAS": {
+    "aciertos": 21,
+    "en_correcto": 3,
+    "junto_a_error": 3
+   },
+   "languagetool/ES_MULTITOKEN_SPELLING_FOUR": {
+    "aciertos": 2,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/ES_SIMPLE_REPLACE_SIMPLE_GUSTARIA": {
+    "aciertos": 1,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/PARA_QUE_IND": {
+    "aciertos": 1,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/EN_RELACION_AL": {
+    "aciertos": 0,
+    "en_correcto": 0,
+    "junto_a_error": 1
+   },
+   "languagetool/PRONOMBRE_SIN_VERBO": {
+    "aciertos": 2,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/SUBJUNTIVO_FUTURO": {
+    "aciertos": 3,
+    "en_correcto": 1,
+    "junto_a_error": 0
+   },
+   "languagetool/AGREEMENT_VERB_PARTICIPLE": {
+    "aciertos": 4,
+    "en_correcto": 0,
+    "junto_a_error": 8
+   },
+   "contexto/CTX_COMA_SOBRANTE": {
+    "aciertos": 0,
+    "en_correcto": 4,
+    "junto_a_error": 4
+   },
+   "languagetool/WHITESPACE_RULE": {
+    "aciertos": 130,
+    "en_correcto": 2,
+    "junto_a_error": 2
+   },
+   "languagetool/QUEISMO": {
+    "aciertos": 1,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/CAYO": {
+    "aciertos": 0,
+    "en_correcto": 1,
+    "junto_a_error": 1
+   },
+   "contexto/CTX_COMA_ENUMERACION": {
+    "aciertos": 49,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/COMMA_PERO": {
+    "aciertos": 32,
+    "en_correcto": 3,
+    "junto_a_error": 8
+   },
+   "languagetool/DIACRITICS_VERB_N_ADJ": {
+    "aciertos": 5,
+    "en_correcto": 0,
+    "junto_a_error": 4
+   },
+   "languagetool/DE_TILDE": {
+    "aciertos": 1,
+    "en_correcto": 1,
+    "junto_a_error": 4
+   },
+   "contexto/CTX_PREGUNTA": {
+    "aciertos": 14,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/SI_AFIRMACION": {
+    "aciertos": 0,
+    "en_correcto": 1,
+    "junto_a_error": 1
+   },
+   "languagetool/SPANISH_WORD_REPEAT_RULE": {
+    "aciertos": 123,
+    "en_correcto": 3,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_HASTA": {
+    "aciertos": 5,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/ES_SIMPLE_REPLACE_SIMPLE_FERNANDEZ": {
+    "aciertos": 4,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/AUNQUE": {
+    "aciertos": 1,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_DEQUEISMO": {
+    "aciertos": 123,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_CONCORDANCIA_ADJETIVO": {
+    "aciertos": 166,
+    "en_correcto": 8,
+    "junto_a_error": 17
+   },
+   "languagetool/CUAL_CON_TILDE": {
+    "aciertos": 0,
+    "en_correcto": 3,
+    "junto_a_error": 2
+   },
+   "languagetool/COMMA_REPETITION": {
+    "aciertos": 4,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/E_SINGLE_CHAR": {
+    "aciertos": 0,
+    "en_correcto": 1,
+    "junto_a_error": 1
+   },
+   "languagetool/DIACRITICS_00": {
+    "aciertos": 3,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/PODER_HABER": {
+    "aciertos": 0,
+    "en_correcto": 0,
+    "junto_a_error": 1
+   },
+   "contexto/CTX_DEBER_DE": {
+    "aciertos": 0,
+    "en_correcto": 2,
+    "junto_a_error": 1
+   },
+   "contexto/CTX_CONTRACCION": {
+    "aciertos": 8,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/R_RR": {
+    "aciertos": 2,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/AGREEMENT_DET_ADJ": {
+    "aciertos": 4,
+    "en_correcto": 1,
+    "junto_a_error": 1
+   },
+   "languagetool/PORQUE": {
+    "aciertos": 15,
+    "en_correcto": 2,
+    "junto_a_error": 10
+   },
+   "languagetool/ES_SIMPLE_REPLACE_SIMPLE_DIA": {
+    "aciertos": 3,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/DEQUEISMO": {
+    "aciertos": 2,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_A_HA": {
+    "aciertos": 16,
+    "en_correcto": 0,
+    "junto_a_error": 1
+   },
+   "languagetool/ES_UNPAIRED_BRACKETS": {
+    "aciertos": 0,
+    "en_correcto": 5,
+    "junto_a_error": 7
+   },
+   "languagetool/TODO_EL": {
+    "aciertos": 0,
+    "en_correcto": 1,
+    "junto_a_error": 0
+   },
+   "languagetool/E_PARTICIPIO": {
+    "aciertos": 1,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/AGREEMENT_DET_NOUN": {
+    "aciertos": 3,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/FALTA_ELEMENTO_ENTRE_VERBOS": {
+    "aciertos": 1,
+    "en_correcto": 0,
+    "junto_a_error": 1
+   },
+   "languagetool/EL_NO_TILDE": {
+    "aciertos": 7,
+    "en_correcto": 1,
+    "junto_a_error": 0
+   },
+   "languagetool/DIACRITICS_OTHERS": {
+    "aciertos": 1,
+    "en_correcto": 2,
+    "junto_a_error": 6
+   },
+   "languagetool/ES_COMPOUNDS_OBSESIVO_COMPULSIVO": {
+    "aciertos": 0,
+    "en_correcto": 1,
+    "junto_a_error": 1
+   },
+   "contexto/CTX_HAY": {
+    "aciertos": 2,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_PREPOSICION": {
+    "aciertos": 113,
+    "en_correcto": 1,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_SEPARADO": {
+    "aciertos": 2,
+    "en_correcto": 0,
+    "junto_a_error": 1
+   },
+   "languagetool/SINO_SI_NO": {
+    "aciertos": 87,
+    "en_correcto": 4,
+    "junto_a_error": 5
+   },
+   "languagetool/ESTA_TILDE": {
+    "aciertos": 0,
+    "en_correcto": 0,
+    "junto_a_error": 2
+   },
+   "languagetool/SIDO": {
+    "aciertos": 0,
+    "en_correcto": 0,
+    "junto_a_error": 2
+   },
+   "languagetool/ES_SIMPLE_REPLACE_SIMPLE_TAMBIEN": {
+    "aciertos": 5,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/NO_SEPARADO": {
+    "aciertos": 1,
+    "en_correcto": 0,
+    "junto_a_error": 10
+   },
+   "languagetool/PREP_VERB": {
+    "aciertos": 12,
+    "en_correcto": 1,
+    "junto_a_error": 1
+   },
+   "languagetool/TE_TILDE2": {
+    "aciertos": 0,
+    "en_correcto": 0,
+    "junto_a_error": 1
+   },
+   "contexto/CTX_HORA": {
+    "aciertos": 6,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_POR_QUE": {
+    "aciertos": 111,
+    "en_correcto": 1,
+    "junto_a_error": 4
+   },
+   "contexto/CTX_AUN": {
+    "aciertos": 0,
+    "en_correcto": 1,
+    "junto_a_error": 1
+   },
+   "contexto/CTX_INTERROGATIVA_INDIRECTA": {
+    "aciertos": 1,
+    "en_correcto": 2,
+    "junto_a_error": 0
+   },
+   "languagetool/ES_SIMPLE_REPLACE_SIMPLE_GONZALEZ": {
+    "aciertos": 2,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_COMA_SUJETO": {
+    "aciertos": 95,
+    "en_correcto": 4,
+    "junto_a_error": 8
+   },
+   "languagetool/DIACRITICS_04": {
+    "aciertos": 1,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/AYA_HAYA": {
+    "aciertos": 1,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_TILDE_PRETERITO": {
+    "aciertos": 1,
+    "en_correcto": 4,
+    "junto_a_error": 7
+   },
+   "languagetool/ES_SPLIT_WORDS": {
+    "aciertos": 4,
+    "en_correcto": 1,
+    "junto_a_error": 0
+   },
+   "languagetool/SINGLE_CHARACTER": {
+    "aciertos": 0,
+    "en_correcto": 1,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_CONCORDANCIA_VERBO": {
+    "aciertos": 235,
+    "en_correcto": 6,
+    "junto_a_error": 10
+   },
+   "languagetool/ES_SIMPLE_REPLACE_SIMPLE_MADE": {
+    "aciertos": 0,
+    "en_correcto": 1,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_HAYA": {
+    "aciertos": 1,
+    "en_correcto": 0,
+    "junto_a_error": 0
+   },
+   "languagetool/PAR_POR": {
+    "aciertos": 0,
+    "en_correcto": 1,
+    "junto_a_error": 0
+   },
+   "contexto/CTX_TILDE_FUTURO": {
+    "aciertos": 6,
+    "en_correcto": 2,
+    "junto_a_error": 1
+   },
+   "contexto/CTX_MAYUSCULA_INICIAL": {
+    "aciertos": 130,
+    "en_correcto": 2,
+    "junto_a_error": 0
+   },
+   "languagetool/SUBJUNTIVO_PASADO2": {
+    "aciertos": 0,
+    "en_correcto": 1,
+    "junto_a_error": 0
+   }
+  }
+ }
+}

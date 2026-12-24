@@ -1,0 +1,26 @@
+LICENCIAS DE LOS COMPONENTES QUE VAN DENTRO DEL PROGRAMA
+
+Qt 6 y PySide6 / Shiboken6 — © The Qt Company Ltd. y otros colaboradores
+  GNU Lesser General Public License v3 (LGPL-3.0.txt), que se apoya en el texto de la
+  GNU General Public License v3 (GPL-3.0.txt). Se incluyen sin modificar, como bibliotecas
+  aparte (carpeta _internal\PySide6): puedes reemplazarlas por otra versión compatible.
+  Código fuente: https://download.qt.io/official_releases/qt/
+                 https://download.qt.io/official_releases/QtForPython/pyside6/
+  Qt incluye a su vez código de otros autores, con licencias permisivas:
+                 https://doc.qt.io/qt-6/licenses-used-in-qt.html
+
+Python — © Python Software Foundation
+  Python Software Foundation License (Python-LICENSE.txt), con las licencias de las
+  bibliotecas que trae.
+
+Los motores (LanguageTool, Java, Hunspell, diccionarios y léxico) llevan las suyas en la carpeta
+«engines»; las fuentes y los íconos, junto a sus archivos (assets\fonts y assets\icons).
+
+
+LICENSES OF THE COMPONENTS INSIDE THE PROGRAM
+
+Qt 6 and PySide6 / Shiboken6 (© The Qt Company Ltd. and other contributors) are used under the
+GNU LGPL v3 (LGPL-3.0.txt, which builds on GPL-3.0.txt). They are included unmodified, as separate
+libraries (_internal\PySide6 folder) that you may replace with another compatible version. Source
+code and the licenses of third-party code inside Qt: links above.
+Python (© Python Software Foundation): PSF License, Python-LICENSE.txt.

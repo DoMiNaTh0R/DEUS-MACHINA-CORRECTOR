@@ -1,0 +1,5 @@
+-r requirements.txt
+pyinstaller>=6.19
+pyinstaller-hooks-contrib
+# Solo para regenerar assets\app.ico desde el logo
+Pillow

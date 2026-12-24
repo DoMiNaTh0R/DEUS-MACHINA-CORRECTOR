@@ -1,0 +1,271 @@
+mitad	tema	oracion	referencias
+d	concordancia	El público asistente aplaudió.	=
+d	concordancia	El público asistentes aplaudió.	El público asistente aplaudió.
+p	concordancia	La gente reunida celebró el gol.	=
+p	concordancia	La gente reunidas celebró el gol.	La gente reunida celebró el gol.
+d	porque	¿Por qué no vienes?	=
+d	porque	¿Porque no vienes?	¿Por qué no vienes?
+d	porque	No voy porque no vienes.	=
+d	porque	No voy por que no vienes.	No voy porque no vienes.
+d	porque	No me dijo el porqué de su enojo.	=
+d	porque	No me dijo el porque de su enojo.	No me dijo el porqué de su enojo.
+p	porque	¿Por qué tardaste tanto?	=
+p	porque	¿Porque tardaste tanto?	¿Por qué tardaste tanto?
+p	porque	Me dormí porque tardaste.	=
+p	porque	Me dormí por qué tardaste.	Me dormí porque tardaste.
+p	porque	Nunca supe el porqué de tanta prisa.	=
+p	porque	Nunca supe el porque de tanta prisa.	Nunca supe el porqué de tanta prisa.
+d	coma	No quiero que vengas.	=
+d	coma	No, quiero que vengas.	=
+p	coma	No espero respuesta.	=
+p	coma	No, espero respuesta.	=
+d	si	Dijo que sí quería ir.	=
+d	si	Dijo que, si quería ir, llamara.	=
+d	si	Le pregunté y dijo que si.	Le pregunté y dijo que sí.
+d	si	Se guardó el dinero para sí.	=
+d	si	Se guardó el dinero para si.	Se guardó el dinero para sí.
+p	si	Me aseguró que sí vendría.	=
+p	si	Avísame si vienes.	=
+p	si	Claro que si.	Claro que sí.
+p	si	Volvió en sí después de un rato.	=
+p	si	Volvió en si después de un rato.	Volvió en sí después de un rato.
+d	tu	Tu casa es más grande que la mía.	=
+d	tu	Tú casa es más grande que la mía.	Tu casa es más grande que la mía.
+d	tu	Tú sabes lo que haces.	=
+d	tu	Tu sabes lo que haces.	Tú sabes lo que haces.
+p	tu	Tu hermano llamó ayer.	=
+p	tu	Tú hermano llamó ayer.	Tu hermano llamó ayer.
+p	tu	Tú eres mi hermano.	=
+p	tu	Tu eres mi hermano.	Tú eres mi hermano.
+d	el	Él vino tarde a la junta.	=
+d	el	El vino tarde a la junta.	Él vino tarde a la junta.
+d	el	El vino tinto me gusta más.	=
+p	el	Él cocina muy bien.	=
+p	el	El cocina muy bien.	Él cocina muy bien.
+p	el	Lo hizo él solo.	=
+p	el	Lo hizo el solo.	Lo hizo él solo.
+d	esta	Esta casa está vacía.	=
+d	esta	Esta casa esta vacía.	Esta casa está vacía.
+d	esta	Está casa está vacía.	Esta casa está vacía.
+p	esta	Esta puerta está cerrada.	=
+p	esta	Esta puerta esta cerrada.	Esta puerta está cerrada.
+p	esta	Está puerta está cerrada.	Esta puerta está cerrada.
+d	preterito	Ayer publicó su primer libro.	=
+d	preterito	Ayer publico su primer libro.	Ayer publicó su primer libro.
+d	preterito	Hoy publico mi primer libro.	=
+d	preterito	Ella practicó toda la tarde.	=
+d	preterito	Ella practico toda la tarde.	Ella practicó toda la tarde.
+d	preterito	Yo practico todas las tardes.	=
+p	preterito	El mes pasado terminó la obra.	=
+p	preterito	El mes pasado termino la obra.	El mes pasado terminó la obra.
+p	preterito	Yo termino la obra mañana.	=
+p	preterito	Mi papá trabajó en esa fábrica veinte años.	=
+p	preterito	Mi papá trabajo en esa fábrica veinte años.	Mi papá trabajó en esa fábrica veinte años.
+p	preterito	Busco trabajo en esa fábrica.	=
+d	haya	Espero que haya llegado.	=
+d	haya	Espero que halla llegado.	Espero que haya llegado.
+d	haya	El arqueólogo halla restos cada año.	=
+p	haya	No creo que haya problema.	=
+p	haya	No creo que halla problema.	No creo que haya problema.
+p	haya	Nadie halla la salida.	=
+d	hecho	Ya ha hecho la tarea.	=
+d	hecho	Ya ha echo la tarea.	Ya ha hecho la tarea.
+d	hecho	Te echo de menos.	=
+p	hecho	Hemos hecho lo posible.	=
+p	hecho	Hemos echo lo posible.	Hemos hecho lo posible.
+p	hecho	Siempre echo la basura en la noche.	=
+d	haber	Vamos a ver qué pasa.	=
+d	haber	Vamos haber qué pasa.	Vamos a ver qué pasa.
+d	haber	Debe haber una salida.	=
+d	haber	Debe a ver una salida.	Debe haber una salida.
+p	haber	A ver si llueve.	=
+p	haber	Haber si llueve.	A ver si llueve.
+p	haber	Puede haber tormenta.	=
+p	haber	Puede a ver tormenta.	Puede haber tormenta.
+d	ahi	Ahí hay un perro.	=
+d	ahi	Hay está tu mochila.	Ahí está tu mochila.
+d	ahi	Ahí que salir temprano.	Hay que salir temprano.
+p	ahi	Por ahí hay una tienda.	=
+p	ahi	Por hay venden pan.	Por ahí venden pan.
+p	ahi	Ahí mucha gente en la plaza.	Hay mucha gente en la plaza.
+d	tuvo	Tuvo que irse.	=
+d	tuvo	Tubo que irse.	Tuvo que irse.
+d	tuvo	El tubo que compré es de cobre.	=
+p	tuvo	No tuvo tiempo de comer.	=
+p	tuvo	No tubo tiempo de comer.	No tuvo tiempo de comer.
+p	tuvo	Ese tubo gotea.	=
+d	sino	No es rojo, sino azul.	=
+d	sino	No es rojo, si no azul.	No es rojo, sino azul.
+d	sino	Si no vienes, me voy.	=
+d	sino	Sino vienes, me voy.	Si no vienes, me voy.
+p	sino	No lo hizo él, sino su hermana.	=
+p	sino	No lo hizo él, si no su hermana.	No lo hizo él, sino su hermana.
+p	sino	Si no comes, te enfermas.	=
+p	sino	Sino comes, te enfermas.	Si no comes, te enfermas.
+d	tambien	Canta tan bien que la contrataron.	=
+d	tambien	Canta también que la contrataron.	Canta tan bien que la contrataron.
+d	tambien	Yo también voy.	=
+p	tambien	Cocina tan bien como su mamá.	=
+p	tambien	Cocina también como su mamá.	Cocina tan bien como su mamá.
+p	tambien	Ella también cocina.	=
+d	de	Quiero que me dé la hora.	=
+d	de	Quiero que me de la hora.	Quiero que me dé la hora.
+d	de	Ya es hora de comer.	=
+p	de	Espero que le dé gusto.	=
+p	de	Espero que le de gusto.	Espero que le dé gusto.
+p	de	El dueño dé la tienda salió.	El dueño de la tienda salió.
+d	se	No sé nada de eso.	=
+d	se	No se nada de eso.	No sé nada de eso.
+d	se	En ese río no se nada por la corriente.	=
+p	se	Ya sé la respuesta.	=
+p	se	Ya se la respuesta.	Ya sé la respuesta.
+p	se	Ya se la di.	=
+d	mi	Este regalo es para mí.	=
+d	mi	Este regalo es para mi.	Este regalo es para mí.
+d	mi	Este regalo es para mi mamá.	=
+p	mi	A mí no me digas.	=
+p	mi	A mi no me digas.	A mí no me digas.
+p	mi	A mi perro no le gusta el agua.	=
+p	mi	A mí perro no le gusta el agua.	A mi perro no le gusta el agua.
+d	mas	Quiero más café.	=
+d	mas	Quiero mas café.	Quiero más café.
+d	mas	Quiso hablar, mas no pudo.	=
+p	mas	Eso es lo más raro de todo.	=
+p	mas	Eso es lo mas raro de todo.	Eso es lo más raro de todo.
+p	mas	Lo intentó, mas no lo logró.	=
+d	aun	Aún no llega el camión.	=
+d	aun	Aun no llega el camión.	Aún no llega el camión.
+d	aun	Aun los expertos se equivocan.	=
+p	aun	Aún falta una hora.	=
+p	aun	Aun falta una hora.	Aún falta una hora.
+p	aun	Ni aun así aceptó.	=
+d	interrogativos	No sé qué decir.	=
+d	interrogativos	No sé que decir.	No sé qué decir.
+d	interrogativos	Sé que vendrá.	=
+d	interrogativos	Me explicó cómo funciona.	=
+d	interrogativos	Me explicó como funciona.	Me explicó cómo funciona.
+d	interrogativos	Funciona como un reloj.	=
+p	interrogativos	Dime cuándo llegas.	=
+p	interrogativos	Dime cuando llegas.	Dime cuándo llegas.
+p	interrogativos	Llámame cuando llegues.	=
+p	interrogativos	Preguntó dónde vivo.	=
+p	interrogativos	Preguntó donde vivo.	Preguntó dónde vivo.
+p	interrogativos	Esa es la calle donde vivo.	=
+d	colectivos	La mayoría de los estudiantes llegó temprano.	=
+d	colectivos	La mayoría de los estudiantes llegaron temprano.	=
+p	colectivos	Un grupo de vecinos protestó.	=
+p	colectivos	Un grupo de vecinos protestaron.	=
+d	sujeto lejano	Los estudiantes de física realizan sus experimentos en el laboratorio.	=
+d	sujeto lejano	Los estudiantes de física realiza sus experimentos en el laboratorio.	Los estudiantes de física realizan sus experimentos en el laboratorio.
+d	sujeto lejano	El informe que entregaron los alumnos contiene errores.	=
+d	sujeto lejano	El informe que entregaron los alumnos contienen errores.	El informe que entregaron los alumnos contiene errores.
+d	sujeto lejano	Los resultados de la encuesta que hizo la empresa sorprendieron a todos.	=
+d	sujeto lejano	Los resultados de la encuesta que hizo la empresa sorprendió a todos.	Los resultados de la encuesta que hizo la empresa sorprendieron a todos.
+p	sujeto lejano	Las maestras de inglés organizan un concurso.	=
+p	sujeto lejano	Las maestras de inglés organiza un concurso.	Las maestras de inglés organizan un concurso.
+p	sujeto lejano	La carta que mandaron mis primos llegó tarde.	=
+p	sujeto lejano	La carta que mandaron mis primos llegaron tarde.	La carta que mandaron mis primos llegó tarde.
+p	sujeto lejano	Las cajas que dejó el repartidor pesan mucho.	=
+p	sujeto lejano	Las cajas que dejó el repartidor pesa mucho.	Las cajas que dejó el repartidor pesan mucho.
+d	a tonica	El agua fría me gusta.	=
+d	a tonica	El agua frío me gusta.	El agua fría me gusta.
+p	a tonica	El arma está cargada.	=
+p	a tonica	El arma está cargado.	El arma está cargada.
+p	a tonica	El aula nueva es luminosa.	=
+p	a tonica	El aula nuevo es luminosa.	El aula nueva es luminosa.
+d	sujeto compuesto	Mi hermana y yo salimos temprano.	=
+d	sujeto compuesto	Mi hermana y yo salieron temprano.	Mi hermana y yo salimos temprano.
+p	sujeto compuesto	Tú y yo sabemos la verdad.	=
+p	sujeto compuesto	Tú y yo saben la verdad.	Tú y yo sabemos la verdad.
+d	se pasiva	Se venden casas en esta calle.	=
+d	se pasiva	Se vende casas en esta calle.	Se venden casas en esta calle.
+d	se pasiva	Se busca a los responsables.	=
+p	se pasiva	Se rentan cuartos para estudiantes.	=
+p	se pasiva	Se renta cuartos para estudiantes.	Se rentan cuartos para estudiantes.
+p	se pasiva	Se atiende a los clientes por orden de llegada.	=
+d	impersonal	Hubo muchos accidentes.	=
+d	impersonal	Hubieron muchos accidentes.	Hubo muchos accidentes.
+d	impersonal	Hace tres años que vivo aquí.	=
+d	impersonal	Hacen tres años que vivo aquí.	Hace tres años que vivo aquí.
+p	impersonal	Había demasiados carros.	=
+p	impersonal	Habían demasiados carros.	Había demasiados carros.
+p	impersonal	Ya habían comido cuando llegué.	=
+p	impersonal	Hacen varias semanas que no llueve.	Hace varias semanas que no llueve.
+p	impersonal	Mis tías hacen tres pasteles cada domingo.	=
+d	de que	Me alegro de que vengas.	=
+d	de que	Me alegro que vengas.	Me alegro de que vengas.
+d	de que	Me alegra que vengas.	=
+d	de que	Pienso que es tarde.	=
+d	de que	Pienso de que es tarde.	Pienso que es tarde.
+d	de que	La idea de que venga me gusta.	=
+p	de que	Estoy seguro de que ganará.	=
+p	de que	Estoy seguro que ganará.	Estoy seguro de que ganará.
+p	de que	Es seguro que ganará.	=
+p	de que	Creo de que lloverá.	Creo que lloverá.
+p	de que	Tengo miedo de que llueva.	=
+p	de que	Tengo miedo que llueva.	Tengo miedo de que llueva.
+d	modo	Quiero que vengas mañana.	=
+d	modo	Quiero que vienes mañana.	Quiero que vengas mañana.
+d	modo	Sé que vienes mañana.	=
+d	modo	Si tuviera dinero, viajaría.	=
+d	modo	Si tendría dinero, viajaría.	Si tuviera dinero, viajaría. || Si tuviese dinero, viajaría.
+d	modo	Si hubiera sabido, hubiera ido.	=
+p	modo	Espero que estés bien.	=
+p	modo	Espero que estás bien.	Espero que estés bien.
+p	modo	Veo que estás bien.	=
+p	modo	Si pudiera, te ayudaría.	=
+p	modo	Si podría, te ayudaría.	Si pudiera, te ayudaría. || Si pudiese, te ayudaría.
+d	conjugacion	Dijiste que vendrías.	=
+d	conjugacion	Dijistes que vendrías.	Dijiste que vendrías.
+d	conjugacion	Ojalá haiga lugar.	Ojalá haya lugar.
+p	conjugacion	¿Comiste algo?	=
+p	conjugacion	¿Comistes algo?	¿Comiste algo?
+p	conjugacion	Quizá haiga tiempo.	Quizá haya tiempo.
+d	preposicion	Eso depende de ti.	=
+d	preposicion	Eso depende en ti.	Eso depende de ti.
+d	preposicion	Voy comer con mi abuela.	Voy a comer con mi abuela.
+p	preposicion	El truco consiste en esperar.	=
+p	preposicion	El truco consiste de esperar.	El truco consiste en esperar.
+p	preposicion	Acabo llegar a la casa.	Acabo de llegar a la casa.
+d	vocativo	Vamos a comer, niños.	=
+d	vocativo	Hola Pedro, ¿cómo estás?	Hola, Pedro, ¿cómo estás?
+p	vocativo	Gracias, doctora.	=
+p	vocativo	Gracias doctora.	Gracias, doctora.
+d	coma sujeto	Juan compró pan.	=
+d	coma sujeto	Los vecinos de la planta baja, compraron pan.	Los vecinos de la planta baja compraron pan.
+d	coma sujeto	Mi hermano, el médico, vive en Puebla.	=
+p	coma sujeto	Las niñas del coro cantaron tres piezas.	=
+p	coma sujeto	Las niñas del coro, cantaron tres piezas.	Las niñas del coro cantaron tres piezas.
+p	coma sujeto	Mi hermano el médico vive en Puebla.	=
+d	medio	Está medio cansada.	=
+d	medio	Está media cansada.	Está medio cansada.
+p	medio	Está medio dormida.	=
+p	medio	Está media dormida.	Está medio dormida.
+d	cuantificador	Hay bastantes sillas.	=
+d	cuantificador	Hay bastante sillas.	Hay bastantes sillas.
+p	cuantificador	Tiene demasiadas cosas.	=
+p	cuantificador	Tiene demasiado cosas.	Tiene demasiadas cosas.
+d	apocope	Fue la primera vez que lo vi.	=
+d	apocope	Fue la primer vez que lo vi.	Fue la primera vez que lo vi.
+d	apocope	Cualquier persona puede entrar.	=
+d	apocope	Cualquiera persona puede entrar.	Cualquier persona puede entrar.
+p	apocope	La tercera parte del grupo faltó.	=
+p	apocope	La tercer parte del grupo faltó.	La tercera parte del grupo faltó.
+p	apocope	Es un gran problema.	=
+p	apocope	Es un grande problema.	Es un gran problema.
+d	nombres	La rosa que me dio Rosa ya se marchitó.	=
+p	nombres	Le conté a Clemente lo que dijo Augusto.	=
+d	iba	Iba a llamarte.	=
+d	iba	Iva a llamarte.	Iba a llamarte.
+d	iba	El precio ya incluye IVA.	=
+p	iba	Iban con prisa.	=
+p	iba	Ivan con prisa.	Iban con prisa.
+p	iba	Iván llegó con prisa.	=
+d	solo	Solo vine a saludar.	=
+d	solo	Sólo vine a saludar.	=
+p	solo	Vive solo en la playa.	=
+p	solo	Vino sólo a saludar.	=
+d	dos lecturas	Vi a Juan cansado.	=
+d	dos lecturas	Llegó el paquete para tu hermana la doctora.	=
+p	dos lecturas	Encontré la puerta abierta y al perro dormido.	=
+p	dos lecturas	Los que estudian aprueban.	=

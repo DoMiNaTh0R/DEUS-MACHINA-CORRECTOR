@@ -1,0 +1,584 @@
+﻿TÉRMINOS DE LICENCIA Y USO
+
+SOFTWARE: Deus Machina Corrector (y todas sus versiones y actualizaciones futuras)
+VERSIÓN: 1.4.0
+AUTOR: Kevin González (DoMiNaTh0R)
+LICENCIA: GNU Affero General Public License, versión 3 (AGPL-3.0) o posterior
+CÓDIGO FUENTE: https://github.com/DoMiNaTh0R/DEUS-MACHINA-CORRECTOR
+FECHA DE ENTRADA EN VIGOR: 24 de diciembre de 2026
+
+Este documento resume, en lenguaje claro, tus derechos y obligaciones al usar
+este software. El texto legal que rige es la GNU Affero General Public License
+v3, incluida íntegramente en el archivo LICENSE. El logotipo, el icono y el
+avatar tienen condiciones propias, recogidas en LICENCIA_LOGO_Y_AVATAR.txt. Los
+motores incluidos (LanguageTool, Java, Hunspell y los diccionarios) conservan
+sus propias licencias, cuyos textos van en la carpeta «engines». En caso de
+discrepancia entre este resumen y esos textos, prevalecen ellos.
+
+Al instalar, copiar, descargar o usar el software aceptas los términos de la
+AGPL-3.0 y, para esas imágenes, los de LICENCIA_LOGO_Y_AVATAR.txt.
+
+
+1. LICENCIA DEL PROGRAMA
+
+1.1 Deus Machina Corrector es SOFTWARE LIBRE. Su código original (la interfaz,
+las reglas de contexto, la revisión de estilo y las estadísticas) se distribuye
+bajo la GNU Affero General Public License versión 3 o, a tu elección, cualquier
+versión posterior.
+
+1.2 Tienes derecho a:
+(a) usar el programa para cualquier finalidad, incluida la comercial, sin pagar
+    ninguna licencia;
+(b) estudiar cómo funciona y acceder a su código fuente completo;
+(c) modificarlo y adaptarlo a tus necesidades;
+(d) redistribuir copias, tal cual o modificadas.
+
+1.3 A cambio, si distribuyes el programa (modificado o no) debes:
+(a) conservar los avisos de copyright, de licencia y de garantía;
+(b) entregar o poner a disposición del destinatario el CÓDIGO FUENTE
+    CORRESPONDIENTE completo, incluidas tus modificaciones, bajo esta misma
+    licencia AGPL-3.0;
+(c) indicar de forma destacada que has modificado el programa y la fecha del
+    cambio;
+(d) no imponer restricciones adicionales sobre los derechos que la AGPL concede
+    a los destinatarios RESPECTO DEL CÓDIGO CUBIERTO POR ESTA LICENCIA. Los
+    componentes de terceros incluidos (Python, Qt, LanguageTool, Java, etc.)
+    conservan sus propias licencias, que siguen aplicándose en sus términos.
+
+1.4 USO A TRAVÉS DE UNA RED (sección 13 de la AGPL). Si modificas este programa
+y ofreces su funcionalidad a otras personas a través de una red (por ejemplo,
+como servicio web o remoto), debes ofrecer a esos usuarios, de forma destacada,
+el código fuente completo de tu versión modificada.
+
+1.5 POR QUÉ AGPL. Por decisión del autor, para que el programa y sus versiones
+modificadas sigan siendo libres, también cuando se ofrezcan como servicio por
+internet. Ninguno de los componentes incluidos obliga a ello: la interfaz usa Qt
+y PySide6 bajo la LGPL v3, que se distribuyen como bibliotecas separadas (ver
+punto 3.1).
+
+1.6 El código fuente correspondiente a cada versión distribuida está disponible
+públicamente en https://github.com/DoMiNaTh0R/DEUS-MACHINA-CORRECTOR.
+
+
+2. PROPIEDAD INTELECTUAL, NOMBRE, LOGOTIPO Y AVATAR
+
+2.1 El copyright del código original pertenece a Kevin González (DoMiNaTh0R).
+La AGPL concede derechos de uso, modificación y redistribución, pero no
+transfiere la titularidad de los derechos de autor.
+
+2.2 El nombre "Deus Machina Corrector" identifica al proyecto original.
+Conforme a la sección 7(e) de la AGPL, no se autoriza usar ese nombre para
+promocionar o dar a entender el respaldo del autor en versiones modificadas: si
+publicas una versión modificada, hazlo bajo un nombre propio.
+
+2.3 EL LOGOTIPO, EL ICONO Y EL AVATAR NO ESTÁN BAJO LA AGPL. Se pueden copiar y
+redistribuir SIN MODIFICAR como parte de copias de este programa, también con
+fines comerciales, y mostrar en capturas, reseñas y tutoriales. Quien publique
+una versión modificada debe reemplazarlos por imágenes propias. El logotipo y el
+icono se crearon con herramientas de inteligencia artificial. El avatar parte de
+un dibujo de Nathan Brown (Room122), publicado como arte gratuito; el autor solo
+se reserva sus cambios. Las condiciones completas están en
+LICENCIA_LOGO_Y_AVATAR.txt.
+
+2.4 Nada de esto restringe los derechos que la AGPL concede sobre el código.
+
+
+3. COMPONENTES DE TERCEROS
+
+3.1 Componentes incluidos en el programa
+Para funcionar sin internet y sin instalar nada más, el programa incluye:
+
+A. Python — Python Software Foundation License (PSF-2.0)
+   Intérprete que ejecuta el programa.
+   https://www.python.org/
+
+B. Qt 6 — GNU Lesser General Public License (LGPL) v3
+   Biblioteca de la interfaz gráfica (© The Qt Company Ltd. y otros
+   colaboradores). Se incluye SIN MODIFICAR, como bibliotecas dinámicas
+   separadas (Qt6*.dll) que puedes reemplazar por otra versión compatible.
+   Código fuente: https://download.qt.io/official_releases/qt/
+
+C. PySide6 y Shiboken6 (Qt for Python) — GNU Lesser General Public License
+   (LGPL) v3
+   Enlace oficial de Python con Qt (© The Qt Company Ltd. y otros
+   colaboradores). Se incluye SIN MODIFICAR, como bibliotecas separadas que
+   puedes reemplazar por otra versión compatible. Los textos de la LGPL v3 y de
+   la GPL v3 van en la carpeta assets\licencias. Código fuente:
+   https://download.qt.io/official_releases/QtForPython/pyside6/
+
+D. LanguageTool — GNU Lesser General Public License (LGPL) v2.1 o posterior
+   Motor de gramática, puntuación y estilo. Se incluye SIN MODIFICAR (archivos
+   .jar en engines\languagetool) y se ejecuta como un programa independiente.
+   Sus bibliotecas internas tienen las licencias detalladas en
+   engines\languagetool\LICENCIAS-TERCEROS.txt.
+   https://languagetool.org/
+
+E. Microsoft Build of OpenJDK — GNU General Public License v2 con la
+   «Classpath Exception»
+   Entorno de Java que ejecuta LanguageTool, reducido con la herramienta jlink
+   a los módulos necesarios y con los ejecutables firmados por Microsoft. Sus
+   avisos legales van en engines\java\legal.
+   https://www.microsoft.com/openjdk
+   Código fuente: https://github.com/microsoft/openjdk-jdk25u
+
+F. Hunspell — triple licencia MPL 1.1 / GPL 2.0 o posterior / LGPL 2.1 o
+   posterior (a elegir)
+   Revisión ortográfica (biblioteca libhunspell, sin modificar). La acompañan
+   las bibliotecas de ejecución de MinGW-w64: libstdc++ y libgcc (GPL 3 con la
+   GCC Runtime Library Exception) y libwinpthread (MIT/BSD). Detalles y textos
+   completos en engines\hunspell (LEEME.txt y la carpeta licencias).
+   https://hunspell.github.io/
+
+G. Diccionarios RLA-ES — triple licencia GPL 3 / LGPL 3 / MPL 1.1 (a elegir)
+   Diccionarios del español de 23 variantes regionales (proyecto RLA-ES).
+   Licencia en engines\diccionarios (LICENSE.md y la carpeta LICENSE).
+   https://github.com/sbosio/rla-es
+
+H. Léxico morfológico (spanish-pos-dict y english-pos-dict, de Jaume Ortolà,
+   Softcatalà y LanguageTool) — GNU Lesser General Public License (LGPL) v2.1
+   Género, número y persona de cada palabra, para revisar concordancias, y
+   palabras en inglés, para reconocerlas. Es una versión MODIFICADA por el autor
+   (23 de diciembre de 2026): un extracto, en otro formato, de los diccionarios
+   que ya incluye LanguageTool, que sigue bajo la LGPL v2.1. Se genera con
+   tools\preparar_lexico.py, incluido en el código fuente, y va en
+   engines\lexico (con su LEEME.txt).
+   https://github.com/jaumeortola/spanish-dict-tools
+   https://github.com/languagetool-org/english-pos-dict
+
+I. Tipografías Inter y Hanken Grotesk — SIL Open Font License 1.1
+   Licencias junto a cada fuente (carpeta assets\fonts).
+
+J. Íconos Material Symbols (Google) — Apache License 2.0
+   Licencia en assets\icons\LICENSE-Apache-2.0.txt.
+
+K. Bibliotecas redistribuibles de Microsoft Visual C++ (vcruntime y msvcp),
+   distribuidas conforme a los términos de redistribución de Microsoft.
+
+3.2 Los motores se incluyen como programas y datos independientes, sin modificar
+(salvo el Java reducido del punto E y el léxico del punto H), y el programa se
+comunica con ellos solo dentro del equipo. Cada uno se rige exclusivamente por
+su propia licencia, que tienes derecho a ejercer directamente (por ejemplo,
+reemplazar LanguageTool o los diccionarios por otra versión compatible).
+
+3.3 Avisos completos
+Los avisos de copyright y los textos completos de licencia de los motores van
+en la carpeta «engines»; los de Qt, PySide6, Python, las fuentes y los íconos,
+en la carpeta «assets» (dentro de _internal en la versión instalada). La pestaña
+«Acerca de» del programa muestra la lista de componentes y abre esas carpetas.
+
+
+4. PRIVACIDAD Y USO DE DATOS
+
+4.1 El software revisa tus textos de forma 100 % local en el equipo del Usuario.
+No envía telemetría, y el autor no recoge, procesa ni almacena datos
+personales, de uso ni los textos que revisas. Solo se conecta a internet para
+las actualizaciones que describe la sección 4.2 bis.
+
+4.2 LOS TEXTOS QUE REVISAS NUNCA SALEN DE TU EQUIPO. El motor de gramática
+(LanguageTool) se ejecuta como un proceso local que solo acepta conexiones
+desde el mismo equipo (127.0.0.1) y arranca con un proxy inexistente, de modo
+que cualquier intento de conexión a internet fallaría. La ortografía (Hunspell)
+y las reglas propias se ejecutan dentro del programa. El programa no necesita
+conexión a internet para funcionar.
+
+4.2 bis ÚNICAS CONEXIONES: LAS ACTUALIZACIONES. El programa solo se conecta a
+internet para dos cosas, a lo más una vez por semana al abrirse o cuando pulsas
+«Buscar actualización»:
+
+(a) Versiones nuevas del propio programa. Consulta las publicadas en su
+    repositorio de GitHub (api.github.com). Solo si pulsas «Descargar e
+    instalar», descarga el instalador (github.com y githubusercontent.com) y
+    comprueba su SHA-256 y que esté firmado por el autor antes de abrirlo.
+    Puedes instalarlo en modo normal (con el asistente) o en modo silencioso
+    (sin preguntas). En modo silencioso, instalar la versión nueva significa
+    que aceptas los términos que la acompañan; quedan en el archivo EULA.txt
+    de la carpeta de instalación.
+(b) Versiones nuevas de Hunspell, el motor de ortografía. Consulta la última
+    publicada (api.github.com, proyecto hunspell) y la compilada para Windows
+    (repo.msys2.org). Solo si pulsas «Actualizar», descarga sus paquetes y
+    comprueba su SHA-256 antes de usarlos. La versión nueva se instala en tu
+    carpeta de datos (sección 4.3) y se rige por su propia licencia
+    (Hunspell: MPL 1.1 / GPL 2 / LGPL 2.1; bibliotecas de ejecución de
+    MinGW-w64: GPL 3 con excepción de GCC y MIT/BSD o, si vienen de LLVM,
+    Apache 2.0 con excepción de LLVM).
+
+En ningún caso envía tus textos ni datos personales. Como en cualquier conexión,
+esos servicios (GitHub y MSYS2, ajenos al autor) reciben tu dirección IP y el
+nombre y la versión del programa, y los tratan según sus propias políticas de
+privacidad. Puedes desactivar cada búsqueda automática en Ajustes >
+Actualizaciones de la app y en Ajustes > Ortografía (Hunspell).
+
+4.3 Los ajustes, los perfiles de palabras ignoradas, los registros técnicos
+(de la app, de LanguageTool y de sus actualizaciones, que no contienen tus
+textos), las versiones de Hunspell que actualices y, mientras se instala, el
+instalador de una versión nueva se guardan solo en
+tu equipo, en %LOCALAPPDATA%\DEUS MACHINA\CorrectorTextosLocal. Si vienes de una
+versión que los guardaba en %LOCALAPPDATA%\CorrectorTextosLocal, el programa los
+pasa ahí la primera vez que lo abres. El desinstalador no borra
+esa carpeta (si reinstalas, conservas tus ajustes y tus palabras); puedes
+borrarla a mano.
+
+4.4 Los textos que pegas o escribes se mantienen en la memoria del programa
+mientras está abierto; el programa no los guarda en disco por su cuenta.
+
+
+5. AUSENCIA DE GARANTÍA (secciones 15 y 16 de la AGPL)
+
+5.1 EL PROGRAMA SE PROPORCIONA "TAL CUAL", SIN GARANTÍA DE NINGÚN TIPO, EXPRESA
+O IMPLÍCITA, INCLUIDAS —SIN LIMITACIÓN— LAS GARANTÍAS DE COMERCIABILIDAD E
+IDONEIDAD PARA UN PROPÓSITO PARTICULAR. TODO EL RIESGO EN CUANTO A LA CALIDAD Y
+AL RENDIMIENTO DEL PROGRAMA LO ASUME EL USUARIO.
+
+5.2 EN NINGÚN CASO, SALVO QUE LA LEY APLICABLE LO EXIJA, EL AUTOR O CUALQUIER
+PERSONA QUE MODIFIQUE O REDISTRIBUYA EL PROGRAMA SERÁ RESPONSABLE DE DAÑOS,
+INCLUIDOS DAÑOS GENERALES, ESPECIALES, INCIDENTALES O CONSECUENTES DERIVADOS
+DEL USO O DE LA IMPOSIBILIDAD DE USAR EL PROGRAMA (INCLUIDA LA PÉRDIDA DE
+DATOS, LA PÉRDIDA DE BENEFICIOS O LOS FALLOS DE INTEROPERABILIDAD), AUN CUANDO
+SE HAYA ADVERTIDO DE LA POSIBILIDAD DE TALES DAÑOS.
+
+5.3 LAS CORRECCIONES SON SUGERENCIAS. Ningún corrector automático detecta todos
+los errores ni acierta siempre: el programa puede no marcar errores reales o
+marcar como error algo que es correcto, y sus sugerencias pueden no ser
+adecuadas al contexto. El Usuario decide qué cambios aplica y es responsable
+de revisar el texto final, sobre todo en documentos académicos, legales,
+profesionales o que vayan a publicarse. El programa no sustituye una revisión
+humana ni la consulta de las obras de referencia de la RAE y la ASALE.
+
+5.4 Recomendaciones prácticas:
+(a) Conserva una copia de tus textos importantes: el programa trabaja sobre lo
+    que pegas o escribes en él y no guarda copias de seguridad.
+(b) LanguageTool usa la memoria indicada en «Ajustes». En textos muy largos o
+    en equipos con poca memoria, la revisión puede tardar más; el programa
+    avisa si la memoria asignada se queda corta.
+
+
+6. USO LEGAL Y CONTENIDO DE TERCEROS
+
+6.1 El Usuario es el único responsable del uso que haga del software y de los
+textos que revise con él.
+
+6.2 El Usuario debe respetar la legislación aplicable y los derechos de autor
+sobre los textos que maneje.
+
+6.3 El Usuario se compromete a cumplir la normativa de exportación y de
+protección de datos que le resulte aplicable.
+
+
+7. VIGENCIA
+
+7.1 Los derechos concedidos por la AGPL-3.0 son perpetuos mientras se cumplan
+sus condiciones. Si incumples la licencia, tus derechos terminan
+automáticamente, con las posibilidades de subsanación previstas en la sección 8
+de la AGPL.
+
+7.2 Las secciones sobre ausencia de garantía y limitación de responsabilidad
+siguen vigentes tras la terminación.
+
+
+8. LEY APLICABLE
+
+8.1 Estos términos se interpretarán conforme a la legislación de los Estados
+Unidos Mexicanos, sin que ello pueda restringir los derechos que la AGPL-3.0
+concede al Usuario ni las garantías legales imperativas de su país de
+residencia.
+
+
+9. CONTACTO
+
+Autor: Kevin González (DoMiNaTh0R)
+Soporte y consultas: https://github.com/DoMiNaTh0R/DEUS-MACHINA-CORRECTOR/issues
+Código fuente: https://github.com/DoMiNaTh0R/DEUS-MACHINA-CORRECTOR
+
+
+================================================================================
+
+
+ENGLISH VERSION:
+
+LICENSE AND USAGE TERMS
+
+SOFTWARE: Deus Machina Corrector (and all its future versions and updates)
+VERSION: 1.4.0
+AUTHOR: Kevin González (DoMiNaTh0R)
+LICENSE: GNU Affero General Public License, version 3 (AGPL-3.0) or later
+SOURCE CODE: https://github.com/DoMiNaTh0R/DEUS-MACHINA-CORRECTOR
+EFFECTIVE DATE: December 24, 2026
+
+This document summarizes, in plain language, your rights and obligations when
+using this software. The governing legal text is the GNU Affero General Public
+License v3, included in full in the LICENSE file. The logo, icon and avatar
+have their own terms, set out in LICENCIA_LOGO_Y_AVATAR.txt. The bundled
+engines (LanguageTool, Java, Hunspell and the dictionaries) keep their own
+licenses, whose texts are in the "engines" folder. In case of any discrepancy
+between this summary and those texts, they prevail.
+
+By installing, copying, downloading or using the software you accept the terms
+of the AGPL-3.0 and, for those images, those of LICENCIA_LOGO_Y_AVATAR.txt.
+
+
+1. PROGRAM LICENSE
+
+1.1 Deus Machina Corrector is FREE SOFTWARE. Its original code (the user
+interface, the context rules, the style checks and the statistics) is
+distributed under the GNU Affero General Public License version 3 or, at your
+option, any later version.
+
+1.2 You have the right to:
+(a) use the program for any purpose, including commercial use, free of charge;
+(b) study how it works and access its complete source code;
+(c) modify it and adapt it to your needs;
+(d) redistribute copies, as-is or modified.
+
+1.3 In exchange, if you distribute the program (modified or not) you must:
+(a) keep the copyright, license and warranty notices;
+(b) provide or make available to the recipient the complete CORRESPONDING
+    SOURCE CODE, including your modifications, under this same AGPL-3.0
+    license;
+(c) prominently state that you modified the program and the date of the change;
+(d) not impose further restrictions on the rights the AGPL grants to
+    recipients WITH RESPECT TO THE CODE COVERED BY THIS LICENSE. The bundled
+    third-party components (Python, Qt, LanguageTool, Java, etc.) keep their
+    own licenses, which continue to apply on their own terms.
+
+1.4 NETWORK USE (AGPL section 13). If you modify this program and offer its
+functionality to others over a network (for example, as a web or remote
+service), you must prominently offer those users the complete source code of
+your modified version.
+
+1.5 WHY AGPL. By the author's decision, so that the program and its modified
+versions remain free, also when offered as an online service. None of the
+included components requires it: the user interface uses Qt and PySide6 under the
+LGPL v3, distributed as separate libraries (see 3.1).
+
+1.6 The corresponding source code for every distributed version is publicly
+available at https://github.com/DoMiNaTh0R/DEUS-MACHINA-CORRECTOR.
+
+
+2. INTELLECTUAL PROPERTY, NAME, LOGO AND AVATAR
+
+2.1 Copyright in the original code belongs to Kevin González (DoMiNaTh0R). The
+AGPL grants rights of use, modification and redistribution, but does not
+transfer ownership of the copyright.
+
+2.2 The name "Deus Machina Corrector" identifies the original project.
+Pursuant to AGPL section 7(e), you may not use that name to promote or imply the
+author's endorsement of modified versions: if you publish a modified version,
+use your own name.
+
+2.3 THE LOGO, ICON AND AVATAR ARE NOT COVERED BY THE AGPL. They may be copied and
+redistributed UNMODIFIED as part of copies of this program, also for commercial
+purposes, and shown in screenshots, reviews and tutorials. Anyone publishing a
+modified version must replace them with their own images. The logo and icon were
+created with artificial intelligence tools. The avatar is based on a drawing by
+Nathan Brown (Room122), published as free artwork; the author only reserves the
+changes made to it. The full terms are in LICENCIA_LOGO_Y_AVATAR.txt.
+
+2.4 None of this restricts any right the AGPL grants over the code.
+
+
+3. THIRD-PARTY COMPONENTS
+
+3.1 Components included in the program
+So that it runs offline without installing anything else, the program
+includes:
+
+A. Python — Python Software Foundation License (PSF-2.0)
+   Interpreter that runs the program.
+   https://www.python.org/
+
+B. Qt 6 — GNU Lesser General Public License (LGPL) v3
+   Graphical user interface library (© The Qt Company Ltd. and other
+   contributors). Included UNMODIFIED, as separate dynamic libraries (Qt6*.dll)
+   that you may replace with another compatible version.
+   Source code: https://download.qt.io/official_releases/qt/
+
+C. PySide6 and Shiboken6 (Qt for Python) — GNU Lesser General Public License
+   (LGPL) v3
+   Official Python bindings for Qt (© The Qt Company Ltd. and other
+   contributors). Included UNMODIFIED, as separate libraries that you may
+   replace with another compatible version. The LGPL v3 and GPL v3 texts are in
+   the assets\licencias folder. Source code:
+   https://download.qt.io/official_releases/QtForPython/pyside6/
+
+D. LanguageTool — GNU Lesser General Public License (LGPL) v2.1 or later
+   Grammar, punctuation and style engine. Included UNMODIFIED (.jar files in
+   engines\languagetool) and run as an independent program. Its internal
+   libraries are licensed as detailed in
+   engines\languagetool\LICENCIAS-TERCEROS.txt.
+   https://languagetool.org/
+
+E. Microsoft Build of OpenJDK — GNU General Public License v2 with the
+   "Classpath Exception"
+   Java runtime that runs LanguageTool, reduced with the jlink tool to the
+   required modules and keeping the executables signed by Microsoft. Its legal
+   notices are in engines\java\legal.
+   https://www.microsoft.com/openjdk
+   Source code: https://github.com/microsoft/openjdk-jdk25u
+
+F. Hunspell — tri-licensed MPL 1.1 / GPL 2.0 or later / LGPL 2.1 or later (at
+   your choice)
+   Spell checking (libhunspell library, unmodified). It comes with the
+   MinGW-w64 runtime libraries: libstdc++ and libgcc (GPL 3 with the GCC
+   Runtime Library Exception) and libwinpthread (MIT/BSD). Details and full
+   texts in engines\hunspell (LEEME.txt and the licencias folder).
+   https://hunspell.github.io/
+
+G. RLA-ES dictionaries — tri-licensed GPL 3 / LGPL 3 / MPL 1.1 (at your
+   choice)
+   Spanish dictionaries for 23 regional variants (RLA-ES project). License in
+   engines\diccionarios (LICENSE.md and the LICENSE folder).
+   https://github.com/sbosio/rla-es
+
+H. Morphological lexicon (spanish-pos-dict and english-pos-dict, by Jaume
+   Ortolà, Softcatalà and LanguageTool) — GNU Lesser General Public License
+   (LGPL) v2.1
+   Gender, number and person of each word, used to check agreement, plus English
+   words, to recognize them. It is a version MODIFIED by the author (December
+   23, 2026): an extract, in another format, of the dictionaries LanguageTool
+   already includes, still under the LGPL v2.1. It is generated with
+   tools\preparar_lexico.py, included in the source code, and it is in
+   engines\lexico (with its LEEME.txt).
+   https://github.com/jaumeortola/spanish-dict-tools
+   https://github.com/languagetool-org/english-pos-dict
+
+I. Inter and Hanken Grotesk typefaces — SIL Open Font License 1.1
+   Licenses next to each font (assets\fonts folder).
+
+J. Material Symbols icons (Google) — Apache License 2.0
+   License in assets\icons\LICENSE-Apache-2.0.txt.
+
+K. Microsoft Visual C++ redistributable libraries (vcruntime and msvcp),
+   distributed under Microsoft's redistribution terms.
+
+3.2 The engines are included as independent, unmodified programs and data
+(except the reduced Java in item E and the lexicon in item H), and the program
+communicates with them only inside the computer. Each one is governed
+exclusively by its own license, which you are entitled to exercise directly (for
+example, by replacing LanguageTool or the dictionaries with another compatible
+version).
+
+3.3 Full notices
+Copyright notices and full license texts for the engines are in the "engines"
+folder; those for Qt, PySide6, Python, the fonts and the icons are in the
+"assets" folder (inside _internal in the installed version). The program's
+"Acerca de" (About) tab lists the components and opens those folders.
+
+
+4. PRIVACY AND DATA USE
+
+4.1 The software checks your texts 100% locally on the User's machine. It sends no
+telemetry, and the author does not collect, process or store personal data,
+usage data or the texts you check. It only connects to the internet for the
+updates described in section 4.2 bis.
+
+4.2 THE TEXTS YOU CHECK NEVER LEAVE YOUR COMPUTER. The grammar engine
+(LanguageTool) runs as a local process that only accepts connections from the
+same computer (127.0.0.1) and starts with a non-existent proxy, so any attempt
+to connect to the internet would fail. Spell checking (Hunspell) and the
+program's own rules run inside the program. The program does not need an
+internet connection to work.
+
+4.2 bis ONLY CONNECTIONS: UPDATES. The program only connects to the internet for
+two things, at most once a week when it opens or when you click "Buscar
+actualización" (Check for update):
+
+(a) New versions of the program itself. It checks the ones published in its
+    GitHub repository (api.github.com). Only if you click "Descargar e
+    instalar" (Download and install) does it download the installer
+    (github.com and githubusercontent.com), and it verifies its SHA-256 and
+    that it is signed by the author before opening it. You can install it in
+    normal mode (with the wizard) or in silent mode (without questions). In
+    silent mode, installing the new version means that you accept the terms
+    that come with it; they are in the EULA.txt file of the installation
+    folder.
+(b) New versions of Hunspell, the spelling engine. It checks the latest
+    released one (api.github.com, hunspell project) and the one built for
+    Windows (repo.msys2.org). Only if you click "Actualizar" (Update) does it
+    download its packages, whose SHA-256 it verifies before using them. The
+    new version is installed in your data folder (section 4.3) and is
+    governed by its own license (Hunspell: MPL 1.1 / GPL 2 / LGPL 2.1;
+    MinGW-w64 runtime libraries: GPL 3 with the GCC exception and MIT/BSD or,
+    if they come from LLVM, Apache 2.0 with the LLVM exception).
+
+It never sends your texts or personal data. As with any connection, those
+services (GitHub and MSYS2, unrelated to the author) receive your IP address and
+the program's name and version, and handle them under their own privacy
+policies. You can turn off each automatic check in Ajustes > Actualizaciones de
+la app (App updates) and in Ajustes > Ortografía (Hunspell).
+
+4.3 Settings, ignored-word profiles, technical logs (from the app, LanguageTool
+and their updates, which do not contain your texts), the Hunspell versions you
+update and, while it is being installed, the installer of a new version are
+stored only on your machine, in
+%LOCALAPPDATA%\DEUS MACHINA\CorrectorTextosLocal. If you come from a version that
+kept them in %LOCALAPPDATA%\CorrectorTextosLocal, the program moves them there the
+first time you open it. The uninstaller does not
+delete that folder (your settings and words survive a reinstall); you can
+delete it by hand.
+
+4.4 The texts you paste or type stay in the program's memory while it is open;
+the program does not save them to disk on its own.
+
+
+5. NO WARRANTY (AGPL sections 15 and 16)
+
+5.1 THE PROGRAM IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING —WITHOUT LIMITATION— THE WARRANTIES OF MERCHANTABILITY AND
+FITNESS FOR A PARTICULAR PURPOSE. THE ENTIRE RISK AS TO THE QUALITY AND
+PERFORMANCE OF THE PROGRAM IS WITH THE USER.
+
+5.2 IN NO EVENT, UNLESS REQUIRED BY APPLICABLE LAW, WILL THE AUTHOR OR ANY
+PARTY WHO MODIFIES OR REDISTRIBUTES THE PROGRAM BE LIABLE FOR DAMAGES,
+INCLUDING ANY GENERAL, SPECIAL, INCIDENTAL OR CONSEQUENTIAL DAMAGES ARISING OUT
+OF THE USE OR INABILITY TO USE THE PROGRAM (INCLUDING LOSS OF DATA, LOSS OF
+PROFITS OR FAILURE TO OPERATE WITH OTHER PROGRAMS), EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGES.
+
+5.3 CORRECTIONS ARE SUGGESTIONS. No automatic checker finds every error or is
+always right: the program may miss real errors or flag correct text as an
+error, and its suggestions may not fit the context. The User decides which
+changes to apply and is responsible for reviewing the final text, especially
+for academic, legal, professional or published documents. The program does not
+replace human proofreading or the reference works of the RAE and ASALE.
+
+5.4 Practical advice:
+(a) Keep a copy of your important texts: the program works on what you paste
+    or type into it and does not keep backups.
+(b) LanguageTool uses the memory set in "Ajustes" (Settings). With very long
+    texts or on computers with little memory, checking may take longer; the
+    program warns you if the assigned memory runs short.
+
+
+6. LEGAL USE AND THIRD-PARTY CONTENT
+
+6.1 The User is solely responsible for how the software is used and for the
+texts checked with it.
+
+6.2 The User must respect applicable law and the copyright in the texts
+handled.
+
+6.3 The User agrees to comply with any applicable export control and data
+protection regulations.
+
+
+7. TERM
+
+7.1 The rights granted by the AGPL-3.0 are perpetual as long as its conditions
+are met. If you violate the license, your rights terminate automatically,
+subject to the reinstatement provisions in section 8 of the AGPL.
+
+7.2 The no-warranty and limitation-of-liability sections survive termination.
+
+
+8. GOVERNING LAW
+
+8.1 These terms shall be interpreted under the laws of the United Mexican
+States, without restricting the rights granted to the User by the AGPL-3.0 or
+any mandatory legal guarantees in the User's country of residence.
+
+
+9. CONTACT
+
+Author: Kevin González (DoMiNaTh0R)
+Support and inquiries: https://github.com/DoMiNaTh0R/DEUS-MACHINA-CORRECTOR/issues
+Source code: https://github.com/DoMiNaTh0R/DEUS-MACHINA-CORRECTOR

@@ -1,0 +1,34 @@
+{
+ "fecha": "2026-12-24",
+ "version": "1.3.0",
+ "languagetool": "6.8",
+ "hunspell": "1.7.2",
+ "faltas": 6591,
+ "textos_correctos": 5559,
+ "palabras_correctas": 147555,
+ "detecta": {
+  "hunspell": 43.3,
+  "languagetool": 72.66,
+  "app": 88.04
+ },
+ "primera_bien": {
+  "hunspell": 32.67,
+  "languagetool": 64.28,
+  "app": 86.03
+ },
+ "impecable": {
+  "hunspell": 17.93,
+  "languagetool": 47.63,
+  "app": 75.79
+ },
+ "avisos_de_mas": {
+  "hunspell": 45.47,
+  "languagetool": 20.77,
+  "app": 5.69
+ },
+ "primera_de_halladas": {
+  "hunspell": 75.44,
+  "languagetool": 88.47,
+  "app": 97.71
+ }
+}

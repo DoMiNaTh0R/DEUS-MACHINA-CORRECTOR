@@ -1,0 +1,147 @@
+mitad	tema	oracion
+d	coloquial	¿Qué onda, güey? ¿Vamos por unos tacos al rato?
+d	coloquial	Ahorita vengo, voy por las tortillas.
+d	coloquial	¡No manches! ¿Neta te dijo eso?
+d	coloquial	Está bien padre tu chamarra, ¿dónde la compraste?
+d	coloquial	Híjole, se me olvidó la cartera en el pesero.
+d	coloquial	Échale ganas, que ya mero acabas.
+d	coloquial	Nos aventamos toda la carretera de un jalón.
+d	coloquial	La neta, no me late ese plan.
+d	coloquial	Se me hace que hoy no va a haber clases.
+d	coloquial	Nomás me falta una hoja para acabar.
+d	coloquial	Mi jefa me mandó a la tiendita por un refresco.
+d	coloquial	¿Mande? No te escuché con tanto ruido.
+d	coloquial	Quedó bien chido el mural del parque.
+p	coloquial	¿Qué hubo, compadre? ¿Cómo va la chamba?
+p	coloquial	Ándale, pues, nos vemos mañana en el metro.
+p	coloquial	Ese güey se cree muy muy.
+p	coloquial	Traigo un antojo de chilaquiles que no te imaginas.
+p	coloquial	De pura casualidad lo topé en el tianguis.
+p	coloquial	El chavo de la esquina vende elotes y esquites.
+p	coloquial	Me choca que lleguen tarde y ni avisen.
+p	coloquial	Pásame el popote, porfa.
+p	coloquial	Fuimos al Oxxo por hielo y botana.
+p	coloquial	¡Órale! Ya quedó, ¿no que no?
+p	coloquial	Al rato te marco, ando bien atareado.
+p	coloquial	Mi carnal se rajó a la mera hora.
+p	coloquial	Está cañón el tráfico en Periférico.
+d	modismo	Me cayó el veinte hasta el otro día.
+d	modismo	Camarón que se duerme se lo lleva la corriente.
+d	modismo	Le echó un ojo al gato y otro al garabato.
+d	modismo	Está lloviendo a cántaros y yo sin paraguas.
+d	modismo	Al mal paso, darle prisa.
+d	modismo	Se hizo de la vista gorda y no dijo nada.
+p	modismo	Más vale tarde que nunca.
+p	modismo	Ya ni llorar es bueno.
+p	modismo	Dios los hace y ellos se juntan.
+p	modismo	No hay mal que por bien no venga.
+p	modismo	Se puso las pilas y sacó diez en el examen.
+p	modismo	El que con lobos anda a aullar se enseña.
+d	comida	En Oaxaca probamos tlayudas, tasajo y chapulines con limón.
+d	comida	Mi abuelita hace el pozole con maíz cacahuazintle.
+d	comida	Para el guacamole necesitas aguacate, jitomate, cebolla y cilantro.
+p	comida	Pedimos dos órdenes de tacos al pastor y un agua de jamaica.
+p	comida	El mole poblano lleva chile mulato, ancho y pasilla.
+p	comida	Le puse epazote a los frijoles y quedaron riquísimos.
+d	lugares	Mis primos viven en Tlalnepantla y trabajan en Azcapotzalco.
+d	lugares	Tomamos el camión de Tlaxcala a San Martín Texmelucan.
+d	lugares	El Nevado de Toluca se ve desde Metepec.
+p	lugares	Fuimos de Coyoacán a Xochimilco en trajinera.
+p	lugares	La carretera a Zihuatanejo pasa por Lázaro Cárdenas.
+p	lugares	Nació en Tepatitlán, pero creció en Guadalajara.
+d	siglas	La UNAM y el IPN firmaron un convenio con el Conacyt.
+d	siglas	Hay que darse de alta en el SAT con la CURP y el RFC.
+d	siglas	El IMSS atiende a los derechohabientes de lunes a viernes.
+p	siglas	El INE publicó los resultados del PREP en la madrugada.
+p	siglas	Paga la tenencia en línea o en una oficina de la SEFIN.
+p	siglas	La OMS y la ONU presentaron el informe en Ginebra.
+d	abreviaturas	El Dr. Ramírez atiende de 9:00 a 14:00 h.
+d	abreviaturas	Vive en Av. Juárez núm. 45, col. Centro, C. P. 06000.
+d	abreviaturas	La reunión es a las 5 p. m. en la sala 3.
+p	abreviaturas	La Lic. Torres y el Ing. Méndez firmaron el acta.
+p	abreviaturas	Véase la pág. 34, fig. 2, del vol. III.
+p	abreviaturas	El Sr. López S. A. de C. V. no es una persona, es una empresa.
+d	correo	Estimada Mtra. Hernández: Por este medio le solicito una constancia de estudios.
+d	correo	Quedo atento a sus comentarios. Reciba un cordial saludo.
+d	correo	Adjunto el archivo en PDF con las correcciones que me pidió.
+p	correo	Buenas tardes, ingeniero: Le confirmo la cita del jueves a las 11:30.
+p	correo	Agradezco de antemano su apoyo y quedo a sus órdenes.
+p	correo	Le escribo para dar seguimiento a la solicitud núm. 1842.
+d	académico	El presente trabajo analiza la relación entre la escolaridad y el ingreso.
+d	académico	Los datos sugieren que la hipótesis nula debe rechazarse con un nivel de confianza del 95 %.
+d	académico	Conviene distinguir entre correlación y causalidad, pues la primera no implica la segunda.
+d	académico	A diferencia de lo que sostiene Weber, la autora propone un modelo cíclico.
+p	académico	La muestra estuvo conformada por 120 participantes de entre 18 y 25 años.
+p	académico	Cabe señalar que ambos métodos arrojaron resultados semejantes.
+p	académico	De lo anterior se desprende que el fenómeno no es reciente.
+p	académico	Se entiende por biodiversidad la variedad de seres vivos de una región.
+d	ciencia	La mitosis consta de cuatro fases: profase, metafase, anafase y telofase.
+d	ciencia	El espectro de la nebulosa muestra líneas de emisión de hidrógeno y oxígeno.
+d	ciencia	La velocidad de escape de la Tierra es de 11.2 km/s.
+d	ciencia	El ácido desoxirribonucleico codifica las proteínas de la célula.
+p	ciencia	Una nebulosa planetaria se forma cuando la estrella expulsa sus capas externas.
+p	ciencia	La fotosíntesis convierte el dióxido de carbono y el agua en glucosa.
+p	ciencia	El electrón tiene carga negativa y espín un medio.
+p	ciencia	La presión arterial normal ronda los 120/80 mmHg.
+d	técnico	Instala Python 3.14, crea un entorno virtual y ejecuta pip install.
+d	técnico	El servidor responde con un código 404 si la ruta no existe.
+d	técnico	Conecta el cable HDMI al puerto de la tarjeta gráfica y reinicia el equipo.
+p	técnico	Haz una copia de seguridad antes de formatear el disco duro.
+p	técnico	La función devuelve una lista vacía cuando no hay coincidencias.
+p	técnico	Abre el archivo config.json y cambia el valor de "tema" a "oscuro".
+d	extranjeras	El software de la laptop se actualiza por wifi.
+d	extranjeras	Escuchamos jazz y blues en un pub de la Roma.
+d	extranjeras	Le mandé un mail con el link del webinar.
+p	extranjeras	Compré un ticket para el show de stand up.
+p	extranjeras	El marketing digital depende mucho del feedback.
+p	extranjeras	Hizo el check-in en el lobby del hotel.
+d	citas	«Solo sé que no sé nada», dijo Sócrates según la tradición.
+d	citas	La maestra preguntó: «¿Quién falta?», y nadie contestó.
+d	citas	Mi papá siempre repetía: "El que madruga, Dios lo ayuda".
+p	citas	"Ya voy", gritó desde la cocina, pero no salió.
+p	citas	El letrero decía: «Prohibido el paso».
+p	citas	—¿Vienes? —preguntó Lucía. —Ahorita no —dijo él—, pero al rato sí.
+d	formato	1. Lava las verduras. 2. Córtalas en cubos. 3. Ponlas a cocer.
+d	formato	Horario: lunes a viernes, 8:00-15:00; sábados, 9:00-13:00.
+d	formato	Total: $1,250.00 (IVA incluido).
+p	formato	Ingredientes: 2 tazas de harina, 1/2 taza de azúcar, 3 huevos.
+p	formato	Fecha de entrega: 15/03/2026. Lugar: edificio B, salón 204.
+p	formato	El marcador quedó 3-1 a favor de las Chivas.
+d	sintaxis	Lo que más me preocupa es que nadie haya dicho nada.
+d	sintaxis	A quien madruga, Dios lo ayuda.
+d	sintaxis	De haberlo sabido, habríamos salido más temprano.
+d	sintaxis	No es que no quiera, es que no puedo.
+d	sintaxis	Cuanto más lo pienso, menos lo entiendo.
+d	sintaxis	Ni mi hermano ni yo sabíamos que la tienda, que llevaba años cerrada, iba a reabrir.
+d	sintaxis	Que no te haya llamado no significa que esté enojada.
+p	sintaxis	Por más que lo intentaron, no lograron abrir la caja.
+p	sintaxis	Habiendo terminado la junta, cada quien se fue por su lado.
+p	sintaxis	Quienes ya hayan pagado pueden pasar directamente a la sala.
+p	sintaxis	Fue ahí donde los vi por última vez.
+p	sintaxis	Tan pronto como supo la noticia, tomó el primer autobús a Morelia.
+p	sintaxis	Los libros que me prestaste, aunque viejos, me sirvieron mucho.
+p	sintaxis	No solo llegó tarde, sino que además olvidó los documentos.
+d	poco habitual	Dejósela abierta por si volvía, y volvió.
+d	poco habitual	Agua que no has de beber, déjala correr.
+d	poco habitual	El otrora poderoso cacique murió solo y pobre.
+p	poco habitual	Allende el río vivían los que nunca pagaban diezmo.
+p	poco habitual	Dicho sea de paso, a mí tampoco me convence.
+p	poco habitual	Más que un músico, era un artesano del silencio.
+d	dos válidas	El mar estaba en calma y la mar parecía un espejo.
+d	dos válidas	Volvió a haber quejas y volvieron a cambiar el horario.
+d	dos válidas	Una docena de huevos cuesta lo mismo que hace un mes.
+p	dos válidas	La mitad de los invitados no confirmó.
+p	dos válidas	La mitad de los invitados no confirmaron.
+p	dos válidas	El 20 % de los alumnos reprobaron.
+d	imperativo	No me lo digas a mí, díselo a ella.
+d	imperativo	Siéntense, por favor, que ya va a empezar la función.
+d	imperativo	Revise su saldo y conserve su comprobante.
+p	imperativo	Pase usted y tome asiento.
+p	imperativo	Cuéntaselo a quien quieras, pero cuéntalo bien.
+p	imperativo	Agite antes de usarse y manténgase fuera del alcance de los niños.
+d	nombres	Sor Juana Inés de la Cruz nació en San Miguel Nepantla.
+d	nombres	Guadalupe Rivera y Socorro Paz fundaron la editorial.
+d	nombres	El señor Bravo y la señora Leal son mis vecinos.
+p	nombres	Diego Rivera pintó los murales de Palacio Nacional.
+p	nombres	Ángeles Delgado le vendió la casa a Domingo Cortés.
+p	nombres	Lázaro Cárdenas nacionalizó el petróleo en 1938.

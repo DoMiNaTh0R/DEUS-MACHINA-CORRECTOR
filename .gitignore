@@ -1,0 +1,33 @@
+# Entorno y cachés
+.venv/
+__pycache__/
+*.pyc
+
+# Motores (~180 MB): se generan con tools\preparar_motores.py
+engines/
+tools/descargas/
+
+# Compilación
+build/
+dist/
+build_nuitka/
+*.spec
+version_info.txt
+
+# El instalador y su script no van en el repositorio: los .exe se publican en Releases
+Instalador/
+
+# Versiones anteriores
+respaldos/
+
+# Resultados que se vuelven a generar con tools\evaluar_textos.py y tools\medir_banco.py
+tests/resultados/*.txt
+tests/resultados/lt_cache.json
+tests/resultados/banco/*.txt
+
+# Certificados y claves: nunca
+*.pfx
+*.p12
+*.pem
+*.key
+.env
