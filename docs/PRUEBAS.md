@@ -27,6 +27,10 @@ LanguageTool y las reglas de contexto aportan resultados (informe en `autoprueba
 
 ## Banco de pruebas
 
+Las cifras publicadas se midieron con la versión 1.3.0, **LanguageTool 6.8** y **Hunspell 1.7.2**. La 1.4.1 lleva las
+mismas reglas y el mismo LanguageTool, con Hunspell 1.7.6; no se ha vuelto a medir. El medidor usa siempre los motores de
+`engines\`, no las actualizaciones de Hunspell instaladas desde la app.
+
 ```bat
 :: mitad de desarrollo, ~20 s
 .venv\Scripts\python.exe tools\medir_banco.py
@@ -59,7 +63,8 @@ ejecutar `tools\informe_banco.py --guardar`, que actualiza las cifras de *Acerca
 ```
 
 Pasa los textos de `tests\` por los mismos motores y opciones que la app y cruza cada marca con
-los errores anotados en su `.csv`. Resultado de la 1.3.0 (antes, la 1.2.0):
+los errores anotados en su `.csv`. Resultado de la 1.3.0 con LanguageTool 6.8 y Hunspell 1.7.2
+(antes, la 1.2.0):
 
 | Texto | Errores anotados | Detectados | 1.ª sugerencia correcta |
 |---|---:|---:|---:|

@@ -12,7 +12,8 @@ Qué deja en engines\\ (se copia junto al .exe al compilar):
                      código necesita de inglés, catalán y portugués para arrancar
     java\\           Java 25 mínimo (jlink desde Microsoft Build of OpenJDK, con las firmas
                      digitales originales para que los antivirus no lo congelen)
-    hunspell\\       libhunspell 1.7.2 (DLL) para la ortografía instantánea
+    hunspell\\       libhunspell (DLL) para la ortografía instantánea: la última versión que MSYS2 tenga
+                     compilada para Windows, con el mismo código que la actualiza desde la app
     diccionarios\\   Diccionarios RLA-ES (es_MX, es_ES, es_AR, ...)
     lexico\\         Género, número y persona de cada palabra (para las concordancias), sacado
                      del diccionario morfológico de LanguageTool (tools\\preparar_lexico.py)
@@ -43,7 +44,9 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(1, str(RAIZ))
 import preparar_lexico  # noqa: E402
+from corrector import actualizador_hunspell  # noqa: E402
 
 DESCARGAS = RAIZ / "tools" / "descargas"
 ENGINES = RAIZ / "engines"
@@ -68,10 +71,8 @@ PLUGIN_DEPENDENCIAS = "org.apache.maven.plugins:maven-dependency-plugin:3.8.1"
 JDK_VERSION = "25"
 JDK_URL = f"https://aka.ms/download-jdk/microsoft-jdk-{JDK_VERSION}-windows-x64.zip"
 
-PYENCHANT_WHEEL = "pyenchant-3.3.0-py3-none-win_amd64.whl"
-PYENCHANT_URL = ("https://files.pythonhosted.org/packages/ad/ae/"
-                 "5624803b62ecb0a20248f0d28ed3f78c78746a032582a016d4b2890c7899/" + PYENCHANT_WHEEL)
-HUNSPELL_DLLS = ["libhunspell-1.7-0.dll", "libstdc++-6.dll", "libgcc_s_seh-1.dll", "libwinpthread-1.dll"]
+# Las bibliotecas cuyas licencias están en tools\licencias\hunspell; si un día MSYS2 añade otra, se avisa
+HUNSPELL_DLLS = {"libhunspell-1.7-0.dll", "libstdc++-6.dll", "libgcc_s_seh-1.dll", "libwinpthread-1.dll"}
 
 DIC_BASE = "https://raw.githubusercontent.com/LibreOffice/dictionaries/master/es/"
 DIC_VARIANTES = [
@@ -471,15 +472,19 @@ def licencias_hunspell():
     destino = ENGINES / "hunspell"
     borrar(destino / "licencias")
     shutil.copytree(LICENCIAS / "hunspell", destino / "licencias")
+    info = json.loads((destino / "version.json").read_text(encoding="utf-8"))
     (destino / "LEEME.txt").write_text(
-        "libhunspell 1.7.2 compilado con MinGW-w64 (MSYS2), tomado del paquete pyenchant 3.3.0. Sin modificar.\n"
+        f"libhunspell {info['version']} y sus bibliotecas, compiladas por MSYS2 (paquete {info['paquete']} de\n"
+        f"{info['origen']}). Se incluyen tal como las publica MSYS2.\n\n"
         "Hunspell: triple licencia MPL 1.1 / GPL 2.0 o posterior / LGPL 2.1 o posterior.\n"
-        "Código fuente: https://github.com/hunspell/hunspell/releases/tag/v1.7.2\n\n"
+        f"Código fuente: https://github.com/hunspell/hunspell/releases/tag/v{info['version']}\n\n"
         "libstdc++-6.dll y libgcc_s_seh-1.dll: GPL 3 con GCC Runtime Library Exception.\n"
         "Código fuente: https://gcc.gnu.org/\n"
         "libwinpthread-1.dll y el código de arranque de MinGW-w64: MIT / BSD y otras permisivas.\n"
         "Código fuente: https://www.mingw-w64.org/\n\n"
-        "Textos completos en la carpeta «licencias».\n",
+        "Código exacto con el que MSYS2 compiló estas bibliotecas, con su receta y sus parches:\n"
+        + "".join(f"  {url}\n" for url in info["fuentes"])
+        + "\nTextos completos en la carpeta «licencias».\n",
         encoding="utf-8")
 
 
@@ -491,19 +496,24 @@ def licencias_diccionarios():
 
 
 def preparar_hunspell() -> dict:
-    titulo("Hunspell 1.7.2")
-    rueda = descargar(PYENCHANT_URL, DESCARGAS / PYENCHANT_WHEEL)
-    destino = ENGINES / "hunspell"
-    borrar(destino)
-    destino.mkdir(parents=True)
-    with zipfile.ZipFile(rueda) as z:
-        for dll in HUNSPELL_DLLS:
-            (destino / dll).write_bytes(z.read("enchant/data/mingw64/bin/" + dll))
+    titulo("Hunspell")
+    disponible = actualizador_hunspell.buscar()
+    with tempfile.TemporaryDirectory() as temporal:
+        nueva = actualizador_hunspell.instalar(disponible, Path(temporal), lambda texto: print(f"  {texto}"))
+        dlls = {p.name for p in nueva.glob("*.dll")}
+        if dlls != HUNSPELL_DLLS:                 # otra rama de MSYS2 u otras dependencias
+            raise SystemExit(f"Hunspell {disponible.version} trae otras bibliotecas ({', '.join(sorted(dlls))}): revisa sus "
+                             "licencias en tools\\licencias\\hunspell y actualiza HUNSPELL_DLLS.")
+        if (ENGINES / "diccionarios" / "es_MX.dic").is_file() and not actualizador_hunspell.probar_en_proceso_aparte(nueva):
+            raise SystemExit(f"Hunspell {disponible.version} no pasó la prueba: se queda el que había.")
+        destino = ENGINES / "hunspell"
+        borrar(destino)
+        shutil.copytree(nueva, destino)
     licencias_hunspell()
-    print(f"  {len(HUNSPELL_DLLS)} DLL en engines\\hunspell")
+    print(f"  Hunspell {disponible.version}: {len(dlls)} DLL en engines\\hunspell")
     return {
         "nombre": "Hunspell",
-        "version": "1.7.2",
+        "version": disponible.version,
         "licencia": "MPL-1.1 OR GPL-2.0-or-later OR LGPL-2.1-or-later",
         "web": "https://hunspell.github.io",
     }

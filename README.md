@@ -18,7 +18,7 @@ conecta para mirar, una vez por semana, si hay una versión nueva de la propia a
 Hunspell (GitHub y MSYS2): no envía tus textos, no descarga nada si no lo pides y cada búsqueda se
 puede apagar en *Ajustes*.
 
-Creado por **DoMiNaTh0R** (Kevin González) · Versión 1.4.0 · Licencia GNU AGPL v3.
+Creado por **DoMiNaTh0R** (Kevin González) · Versión 1.4.1 · Licencia GNU AGPL v3.
 
 **[Descargar el instalador](https://github.com/DoMiNaTh0R/DEUS-MACHINA-CORRECTOR/releases/latest)** · [Código fuente](https://github.com/DoMiNaTh0R/DEUS-MACHINA-CORRECTOR) · [Soporte y consultas](https://github.com/DoMiNaTh0R/DEUS-MACHINA-CORRECTOR/issues)
 
@@ -39,7 +39,7 @@ están en [Qué agrega la app a cada motor](#qué-agrega-la-app-a-cada-motor).
 | Motor                                                          | Qué hace                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | Licencia                       |
 | -------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------ |
 | **LanguageTool 6.8** (local)                                   | Gramática, concordancia, tildes diacríticas, dequeísmo, puntuación, tipografía, confusiones                                                                                                                                                                                                                                                                                                                                                                                                      | LGPL 2.1+                      |
-| **Hunspell 1.7.2**                                             | Ortografía instantánea (incluye superlativos como *cansadísimo*)                                                                                                                                                                                                                                                                                                                                                                                                                                 | MPL 1.1 / GPL 2 / LGPL 2.1     |
+| **Hunspell 1.7.6**                                             | Ortografía instantánea (incluye superlativos como *cansadísimo*)                                                                                                                                                                                                                                                                                                                                                                                                                                 | MPL 1.1 / GPL 2 / LGPL 2.1     |
 | **Diccionarios RLA-ES 2.9**                                    | 23 variantes regionales (México, España, Argentina…)                                                                                                                                                                                                                                                                                                                                                                                                                                             | GPL 3 / LGPL 3 / MPL 1.1       |
 | **Léxico morfológico** (spanish-pos-dict 2.5, de LanguageTool) | Género, número y persona de 718 mil formas, para la concordancia y para ordenar las sugerencias por frecuencia de uso                                                                                                                                                                                                                                                                                                                                                                            | LGPL 2.1                       |
 | **Microsoft Build of OpenJDK 25** (mínimo, con `jlink`)        | Ejecuta LanguageTool                                                                                                                                                                                                                                                                                                                                                                                                                                                                             | GPL 2 + excepción de classpath |
@@ -55,7 +55,8 @@ están en [Qué agrega la app a cada motor](#qué-agrega-la-app-a-cada-motor).
 
 Medido con 6 591 faltas puestas a propósito en oraciones reales y 5 559 textos bien escritos
 (147 555 palabras de prensa, novelas, Wikipedia y frases de diario) que **no se usaron para ajustar
-la app**. La 1.4.0 revisa con las mismas reglas y motores que la 1.3.0, así que las cifras son las mismas:
+la app**. Se midió con la versión 1.3.0, LanguageTool 6.8 y Hunspell 1.7.2. La 1.4.1 lleva las mismas reglas
+y el mismo LanguageTool, con Hunspell 1.7.6:
 
 |                                            | Hunspell solo | LanguageTool solo | Versión 1.2.0 | **Versión 1.3.0** |
 | ------------------------------------------ | ------------: | ----------------: | ------------: | ----------------: |
@@ -233,7 +234,7 @@ Apache 2.0.
 **Código fuente de los componentes incluidos:**
 [LanguageTool 6.8](https://github.com/languagetool-org/languagetool/tree/v6.8) ·
 [OpenJDK 25 de Microsoft](https://github.com/microsoft/openjdk-jdk25u) ·
-[Hunspell 1.7.2](https://github.com/hunspell/hunspell/releases/tag/v1.7.2) ·
+[Hunspell 1.7.6](https://github.com/hunspell/hunspell/releases/tag/v1.7.6) ·
 [RLA-ES 2.9](https://github.com/sbosio/rla-es/releases/tag/v2.9) ·
 [spanish-pos-dict](https://github.com/jaumeortola/spanish-dict-tools) ·
 [english-pos-dict](https://github.com/languagetool-org/english-pos-dict) ·

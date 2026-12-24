@@ -6,7 +6,7 @@ APP_EXE = "DeusMachinaCorrector"         # nombre del ejecutable y de su carpeta
 APP_ID = "CorrectorTextosLocal"          # carpeta de datos: es el nombre anterior de la app; no cambiarlo o se
                                          # perderían los ajustes y las palabras ignoradas de quien ya la usa
 APP_EDITOR = "DEUS MACHINA"              # carpeta del editor en %LOCALAPPDATA%: los datos van en <editor>\\<APP_ID>
-APP_VERSION = "1.4.0"
+APP_VERSION = "1.4.1"
 APP_AUTOR = "DoMiNaTh0R"
 APP_AUTOR_NOMBRE = "Kevin González"
 APP_ANIO = "2026"

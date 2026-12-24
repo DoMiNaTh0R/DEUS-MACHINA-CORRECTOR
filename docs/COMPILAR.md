@@ -36,7 +36,9 @@ en `engines\` (~230 MB):
 - `java\` — Java 25 mínimo creado con `jlink` desde **Microsoft Build of OpenJDK** (69 MB),
   con la **firma digital original** de los ejecutables (ver [Problemas al compilar](#problemas-al-compilar)).
   Los módulos necesarios se calculan con `jdeps` sobre los .jar de LanguageTool.
-- `hunspell\` — `libhunspell` y sus 3 DLL de MinGW.
+- `hunspell\` — la última versión de `libhunspell` que MSYS2 tenga compilada para Windows y sus 3 DLL de
+  MinGW, con su SHA-256 comprobado. `version.json` y `LEEME.txt` dicen cuál es y dónde está su código exacto.
+  Para ponerla al día antes de compilar: `tools\preparar_motores.py --solo hunspell`.
 - `diccionarios\` — las 23 variantes RLA-ES.
 - `lexico\` — `es_morfologia.sqlite` (41 MB): el diccionario morfológico de LanguageTool
   (`spanish-pos-dict`) volcado con el JDK completo de `tools\descargas` (`tools\preparar_lexico.py`).
@@ -149,6 +151,7 @@ tools/banco_pruebas.py     arma el banco de pruebas
 tools/medir_banco.py       mide una versión con el banco
 tools/informe_banco.py     tablas del informe y cifras de «Acerca de»
 tools/imagen_comparacion.py  imágenes de docs\ con las cifras de «Acerca de»
+tools/captura_app.py         capturas de la app de docs\, con un texto de ejemplo
 tools/evaluar_textos.py    mide con textos y sus errores anotados en .csv
 build_pyinstaller.py       compila con PyInstaller, firma el .exe y ejecuta la autoprueba
 ```

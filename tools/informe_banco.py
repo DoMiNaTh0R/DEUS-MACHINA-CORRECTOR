@@ -49,11 +49,17 @@ def version_app() -> str:
     return re.search(r'APP_VERSION\s*=\s*"([^"]+)"', (RAIZ / "corrector" / "__init__.py").read_text(encoding="utf-8")).group(1)
 
 
+def version_motores() -> dict:
+    """Los motores de engines\\, que son los que usa medir_banco.py: se anotan junto a las cifras."""
+    info = json.loads((RAIZ / "engines" / "motores.json").read_text(encoding="utf-8"))
+    return {k: info[k]["version"] for k in ("languagetool", "hunspell")}
+
+
 def medicion(nueva: dict, motores: dict) -> dict:
     app = nueva["app"]
     todas = {"app": cifras(app), **{k: cifras(motores[v]) for k, v in QUIENES.items()}}
     datos = {
-        "fecha": datetime.date.today().isoformat(), "version": version_app(), "languagetool": "6.8", "hunspell": "1.7.2",
+        "fecha": datetime.date.today().isoformat(), "version": version_app(), **version_motores(),
         "faltas": app["errores"]["n"], "textos_correctos": app["correctos"]["total"]["textos"],
         "palabras_correctas": app["correctos"]["total"]["palabras"],
     }

@@ -216,6 +216,13 @@ def _paquete_verificado(disponible: Disponible, nombre: str, progreso) -> tarfil
     return tarfile.open(fileobj=io.BytesIO(datos), mode="r:zst" if datos[:4] == b"\x28\xb5\x2f\xfd" else "r:*")
 
 
+def codigo_fuente(disponible: Disponible, nombre: str) -> str:
+    """Dirección del código exacto con el que MSYS2 compiló un paquete (con sus parches y su receta)."""
+    campos = disponible.indice[nombre]
+    base = campos.get("BASE", [nombre])[0]
+    return f"{REPO}sources/{base}-{campos['VERSION'][0]}.src.tar.zst"
+
+
 def _dlls_de(tar: tarfile.TarFile) -> dict[str, bytes]:
     salida = {}
     for miembro in tar.getmembers():
@@ -244,6 +251,7 @@ def instalar(disponible: Disponible, carpeta_base: Path, progreso=None) -> Path:
         # Dependencias: lo que importe cada DLL y no sea de Windows, buscado en los paquetes de MSYS2
         pendientes = [dll_hunspell]
         cargados = {}
+        usados = [disponible.prefijo + "hunspell"]
         candidatos = paquetes_candidatos(disponible.indice, disponible.prefijo)
         while pendientes:
             dll = pendientes.pop()
@@ -256,6 +264,8 @@ def instalar(disponible: Disponible, carpeta_base: Path, progreso=None) -> Path:
                         cargados[paquete] = _dlls_de(_paquete_verificado(disponible, paquete, progreso))
                     if importada in cargados[paquete]:
                         encontrada = cargados[paquete][importada]
+                        if paquete not in usados:
+                            usados.append(paquete)
                         break
                 if encontrada is None:
                     raise ErrorActualizacion(f"Falta {importada}, de la que depende {dll}.")
@@ -266,6 +276,7 @@ def instalar(disponible: Disponible, carpeta_base: Path, progreso=None) -> Path:
         (temporal / "version.json").write_text(json.dumps({
             "version": disponible.version, "paquete": disponible.paquete, "origen": f"{REPO}{disponible.rama}/",
             "archivos": {n: hashlib.sha256(d).hexdigest() for n, d in archivos.items()},
+            "fuentes": list(dict.fromkeys(codigo_fuente(disponible, p) for p in usados)),
             "probada": False}, ensure_ascii=False, indent=2), encoding="utf-8")
         shutil.rmtree(destino, ignore_errors=True)
         temporal.rename(destino)

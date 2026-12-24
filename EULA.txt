@@ -1,7 +1,7 @@
 ﻿TÉRMINOS DE LICENCIA Y USO
 
 SOFTWARE: Deus Machina Corrector (y todas sus versiones y actualizaciones futuras)
-VERSIÓN: 1.4.0
+VERSIÓN: 1.4.1
 AUTOR: Kevin González (DoMiNaTh0R)
 LICENCIA: GNU Affero General Public License, versión 3 (AGPL-3.0) o posterior
 CÓDIGO FUENTE: https://github.com/DoMiNaTh0R/DEUS-MACHINA-CORRECTOR
@@ -298,7 +298,7 @@ ENGLISH VERSION:
 LICENSE AND USAGE TERMS
 
 SOFTWARE: Deus Machina Corrector (and all its future versions and updates)
-VERSION: 1.4.0
+VERSION: 1.4.1
 AUTHOR: Kevin González (DoMiNaTh0R)
 LICENSE: GNU Affero General Public License, version 3 (AGPL-3.0) or later
 SOURCE CODE: https://github.com/DoMiNaTh0R/DEUS-MACHINA-CORRECTOR

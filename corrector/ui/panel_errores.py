@@ -46,7 +46,9 @@ class ModeloErrores(QAbstractListModel):
 
 class DelegadoError(QStyledItemDelegate):
     def sizeHint(self, opcion, indice):
-        return QSize(opcion.rect.width(), ALTO_FILA)
+        # La lista estira cada fila a su ancho. Pedir aquí el ancho actual dejaba una barra horizontal de más
+        # cuando la primera lista larga hacía aparecer la vertical
+        return QSize(1, ALTO_FILA)
 
     def paint(self, pintor: QPainter, opcion, indice):
         error: ErrorEditor = indice.data(Qt.ItemDataRole.UserRole)
